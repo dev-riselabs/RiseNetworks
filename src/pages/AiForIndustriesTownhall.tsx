@@ -42,45 +42,45 @@ export const AiForIndustriesTownhall: React.FC = () => {
     {
       title: 'Influence Public Discourse',
       description: "Shape narratives around AI's role in sustainable development, digital inclusion, and job creation.",
-      image: '/images/partner_sponsor_the_next_gen_img.png',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
     {
       title: 'Foster Cross-Sector Collaboration',
       description: 'Build partnerships that accelerate inclusive and locally relevant AI adoption.',
-      image: '/images/partner_sponsor_the_next_gen_img.png',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
     {
       title: 'Create Strategic Frameworks',
       description: 'Connect policymakers, researchers, and enterprise leaders to guide responsible technology innovation.',
-      image: '/images/partner_sponsor_the_next_gen_img.png',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
     {
       title: 'Accelerate Industrial Transformation',
       description: 'Equip key economic sectors with actionable frameworks and localized artificial intelligence tools.',
-      image: '/images/partner_sponsor_the_next_gen_img.png',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
   ]
 
   const focusAreas: FocusAreaCard[] = [
     {
       title: 'AI in Finance',
-      image: '/images/ai_indus_1.png',
+      image: '/images/townhall_1.jpg',
     },
     {
       title: 'AI in Education',
-      image: '/images/ai_indus_1.png',
+      image: '/images/townhall_1.jpg',
     },
     {
       title: 'AI in Governance',
-      image: '/images/ai_indus_1.png',
+      image: '/images/townhall_1.jpg',
     },
     {
       title: 'AI in Healthcare',
-      image: '/images/ai_indus_1.png',
+      image: '/images/townhall_1.jpg',
     },
     {
       title: 'AI in Agriculture',
-      image: '/images/ai_indus_1.png',
+      image: '/images/townhall_1.jpg',
     },
   ]
 

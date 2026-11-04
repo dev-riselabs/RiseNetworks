@@ -12,23 +12,23 @@ export const Partners: React.FC = () => {
   const impactCards = [
     {
       title: 'Empower\nLearners',
-      image: '/images/home_hero_img_1.png',
+      image: '/images/partner_image_1.jpg',
     },
     {
       title: 'Bridge\nInequality Gaps',
-      image: '/images/home_hero_img_2.png',
+      image: '/images/partner_image_2.jpg',
     },
     {
       title: 'Strengthen\nTalent Pipelines',
-      image: '/images/about_hero_img.png',
+      image: '/images/partner_image_3.jpg',
     },
     {
       title: 'Drive Ethical\nAI Innovation',
-      image: '/images/hero_where_we_create_impact.png',
+      image: '/images/partner_image_1.jpg',
     },
     {
       title: 'Transform\nCommunities',
-      image: '/images/about_we_are_here_bg.png',
+      image: '/images/partner_image_2.jpg',
     },
   ]
 

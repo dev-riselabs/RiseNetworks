@@ -63,23 +63,23 @@ export const Programs: React.FC = () => {
   const programTracks: ProgramTrackCard[] = [
     {
       title: 'Graduate\nDevelopment\nPrograms',
-      image: '/images/home_hero_img_1.png',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
     {
       title: 'Mid Level & Senior\nManagement\nPrograms',
-      image: '/images/partner_who_can_partner_img.png',
+      image: '/images/programs_1.jpg',
     },
     {
       title: 'Industry Upskilling\nPrograms',
-      image: '/images/our_program_connected_ecosystem.png',
+      image: '/images/programs_2.jpg',
     },
     {
       title: 'Executive &\nPolicy Leadership\nPrograms',
-      image: '/images/hero_where_we_create_impact.png',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
     {
       title: 'Community &\nGrassroots AI\nPrograms',
-      image: '/images/about_we_are_here_bg.png',
+      image: '/images/programs_1.jpg',
     },
   ]
 

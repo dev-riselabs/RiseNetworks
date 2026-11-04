@@ -23,19 +23,19 @@ export const AiForEducationTownhall: React.FC = () => {
   const resultCards = [
     {
       title: 'Explore New\nTechnologies',
-      image: '/images/home_hero_img_1.png',
+      image: '/images/townhall_1.jpg',
     },
     {
       title: 'Benchmark and\nCollaborate',
-      image: '/images/partner_who_can_partner_img.png',
+      image: '/images/townhall_2.jpg',
     },
     {
       title: 'Connect and\nLead',
-      image: '/images/our_program_connected_ecosystem.png',
+      image: '/images/partner_image_1.jpg',
     },
     {
       title: 'Transform\nClassrooms & Policy',
-      image: '/images/hero_where_we_create_impact.png',
+      image: '/images/townhall_1.jpg',
     },
   ]
 
@@ -295,6 +295,12 @@ export const AiForEducationTownhall: React.FC = () => {
                 <img
                   src={card.image}
                   alt={card.title.replace('\n', ' ')}
+                  onError={(e) => {
+                    const target = e.currentTarget
+                    if (target.src.endsWith('.jpg')) {
+                      target.src = target.src.replace(/\.jpg$/, '.png')
+                    }
+                  }}
                   className="w-full h-full object-cover rounded-[inherit] group-hover:scale-105 transition-transform duration-500"
                 />
 

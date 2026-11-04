@@ -26,22 +26,22 @@ const WHY_DONATE_ITEMS: AccordionItem[] = [
 const IMPACT_CAROUSEL_ITEMS = [
   {
     id: '1',
-    image: '/images/partner_who_can_partner_img.png',
+    image: '/images/scholarship_eligibility_img.jpg',
     description: 'Providing full scholarships and hands-on mentorship for youth in underserved communities.',
   },
   {
     id: '2',
-    image: '/images/partner_sponsor_the_next_gen_img.png',
+    image: '/images/scholarship_eligibility_img.jpg',
     description: 'Funding dedicated AI labs and GPU compute workstations across educational institutions.',
   },
   {
     id: '3',
-    image: '/images/partner_who_can_partner_img.png',
+    image: '/images/scholarship_eligibility_img.jpg',
     description: 'Supporting female innovators and developers breaking barriers in artificial intelligence.',
   },
   {
     id: '4',
-    image: '/images/partner_sponsor_the_next_gen_img.png',
+    image: '/images/scholarship_eligibility_img.jpg',
     description: 'Accelerating African datasets and sovereign LLM solutions for local challenges.',
   },
 ]

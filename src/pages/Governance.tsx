@@ -125,25 +125,25 @@ const GOVERNANCE_INITIATIVES: InitiativeCard[] = [
     id: 'africa-next-forum-unga',
     title: 'AfricaNextForum@UNGA',
     description: "Shaping governance that drives Africa's AI and digital future.",
-    image: '/images/project_africa_next_img.png',
+    image: '/images/gov_1.jpg',
   },
   {
     id: 'policy-governance-capacity',
     title: 'Policy & Governance Capacity Building',
     description: 'Equipping policymakers and institutions to navigate emerging technologies.',
-    image: '/images/hero_where_we_create_impact.png',
+    image: '/images/gov_2.png',
   },
   {
     id: 'ai-governance-ethics',
     title: 'AI Governance & Ethics Frameworks',
     description: 'Generating evidence and actionable guidance for ethical and inclusive AI adoption.',
-    image: '/images/article_1.png',
+    image: '/images/gov_3.png',
   },
   {
     id: 'civic-tech-democratic-integrity',
     title: 'Civic Tech & Democratic Integrity',
     description: 'Empowering democratic institutions and citizen engagement through trusted digital tools.',
-    image: '/images/events_ai_festival.png',
+    image: '/images/gov_1.jpg',
   },
 ]
 
