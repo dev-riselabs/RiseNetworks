@@ -78,13 +78,13 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                     /* Active Row Layout with Description/Bullets on left and Protruding Image on the Right */
                     <div className="relative py-5 sm:py-9 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[180px] overflow-visible">
                       {/* Text content on the left */}
-                      <div className="max-w-xl lg:max-w-2xl pr-0 md:pr-4 w-full md:w-auto">
+                      <div className="max-w-2xl lg:max-w-3xl xl:max-w-4xl pr-0 md:pr-8 lg:pr-12 w-full md:w-7/12 lg:w-8/12">
                         <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2 sm:mb-3">
                           {item.title}
                         </h3>
 
                         {item.description && (
-                          <p className="text-xs sm:text-sm lg:text-[15px] text-muted font-normal leading-relaxed max-w-lg lg:max-w-xl">
+                          <p className="text-xs sm:text-sm lg:text-[15px] text-neutral-700 font-normal leading-relaxed max-w-2xl lg:max-w-3xl">
                             {item.description}
                           </p>
                         )}
@@ -112,20 +112,26 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
 
                       {/* Floating Image on the Right */}
                       <div className="hidden md:block absolute right-6 sm:right-10 lg:right-16 top-1/2 -translate-y-1/2 z-30 shrink-0 pointer-events-none">
-                        <img
-                          src={item.image}
-                          alt={item.title}
-                          className="w-[260px] sm:w-[300px] lg:w-[360px] h-[260px] sm:h-[300px] lg:h-[360px] object-cover rounded-[24px] lg:rounded-[28px] shadow-2xl transition-all duration-300"
-                        />
+                        <div className="relative w-[260px] sm:w-[300px] lg:w-[360px] h-[260px] sm:h-[300px] lg:h-[360px] rounded-[24px] lg:rounded-[28px] overflow-hidden shadow-2xl">
+                          <img
+                            src={item.image}
+                            alt={item.title}
+                            className="w-full h-full object-cover transition-all duration-300"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                        </div>
                       </div>
 
                       {/* Mobile visible image */}
                       <div className="md:hidden mt-4 w-full flex justify-center">
-                        <img
-                          src={item.image}
-                          alt={item.title}
-                          className="w-full max-w-[260px] h-auto object-cover rounded-[18px] shadow-md"
-                        />
+                        <div className="relative w-full max-w-[260px] rounded-[18px] overflow-hidden shadow-md">
+                          <img
+                            src={item.image}
+                            alt={item.title}
+                            className="w-full h-auto object-cover"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                        </div>
                       </div>
                     </div>
                   ) : (

@@ -37,14 +37,14 @@ export const Contact: React.FC = () => {
     <div className="w-full bg-white">
       {/* Contact Form Section */}
       <section className="w-full pt-32 sm:pt-40 lg:pt-44 pb-16 sm:pb-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full flex flex-col items-center">
           {/* Main Title matching Screenshot */}
           <h1 className="font-bricolage text-3xl sm:text-4xl md:text-5xl font-semibold text-dark text-center tracking-tight mb-12 sm:mb-16">
             Contact Us
           </h1>
 
-          {/* Form Container */}
-          <div className="w-full">
+          {/* Centered Form Container */}
+          <div className="w-full max-w-4xl mx-auto">
             {submitted && (
               <div className="mb-6 p-4 rounded-2xl bg-[#E8F8F5] border border-[#16A085]/30 text-[#16A085] text-sm font-medium text-center animate-in fade-in duration-300">
                 ✓ Thank you! Your message has been sent successfully. We will get back to you shortly.

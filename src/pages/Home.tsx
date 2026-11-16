@@ -126,7 +126,7 @@ export const Home: React.FC = () => {
             </h1>
 
             {/* Subheading */}
-            <p className="text-sm sm:text-lg lg:text-xl text-muted font-normal leading-relaxed max-w-3xl">
+            <p className="text-sm sm:text-lg lg:text-xl text-neutral-700 font-normal leading-relaxed max-w-3xl">
               Driving inclusive digital transformation through world-class AI education, ethical tech policy and community-driven innovation across Africa.
             </p>
           </div>
@@ -153,22 +153,24 @@ export const Home: React.FC = () => {
               </div>
 
               {/* Left Image: Longer, sits beneath buttons */}
-              <div className="relative w-full overflow-hidden rounded-[24px] sm:rounded-[32px] shadow-sm">
+              <div className="relative w-full overflow-hidden rounded-[24px] sm:rounded-[32px] shadow-sm group">
                 <img
                   src="/images/home_hero_img_1.png"
                   alt="Rise Networks AI Fellowship"
-                  className="w-full h-[280px] sm:h-[480px] lg:h-[700px] object-cover object-top rounded-[24px] sm:rounded-[32px]"
+                  className="w-full h-[280px] sm:h-[480px] lg:h-[700px] object-cover object-top rounded-[24px] sm:rounded-[32px] transition-transform duration-500 group-hover:scale-[1.02]"
                 />
+                <div className="absolute inset-0 rounded-[24px] sm:rounded-[32px] bg-gradient-to-t from-black/35 via-black/10 to-transparent pointer-events-none" />
               </div>
             </div>
 
             {/* Right Column: Right Image aligned with top of buttons */}
-            <div className="relative w-full overflow-hidden rounded-[24px] sm:rounded-[32px] shadow-sm">
+            <div className="relative w-full overflow-hidden rounded-[24px] sm:rounded-[32px] shadow-sm group">
               <img
                 src="/images/home_hero_img_2.png"
                 alt="Rise Networks Community"
-                className="w-full h-[280px] sm:h-[480px] lg:h-[660px] object-cover object-top rounded-[24px] sm:rounded-[32px]"
+                className="w-full h-[280px] sm:h-[480px] lg:h-[660px] object-cover object-top rounded-[24px] sm:rounded-[32px] transition-transform duration-500 group-hover:scale-[1.02]"
               />
+              <div className="absolute inset-0 rounded-[24px] sm:rounded-[32px] bg-gradient-to-t from-black/35 via-black/10 to-transparent pointer-events-none" />
             </div>
           </div>
 
@@ -176,16 +178,16 @@ export const Home: React.FC = () => {
       </section>
 
       {/* Partners Section */}
-      <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
+      <section className="w-full bg-white py-12 sm:py-16 lg:py-20">
         <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Headline */}
-          <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-[1.15] max-w-3xl mb-8 sm:mb-14">
+          <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-[1.15] max-w-3xl mb-6 sm:mb-10 lg:mb-12">
             Our partners and students <br />
             remain our foremost priority.
           </h2>
 
           {/* Logos Row */}
-          <div className="flex flex-wrap items-center justify-between gap-6 sm:gap-10 lg:gap-14">
+          <div className="flex flex-wrap items-center justify-between gap-8 sm:gap-12 lg:gap-16">
             {partners.map((partner) => (
               <div
                 key={partner.name}
@@ -203,7 +205,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* About Rise Networks Section */}
-      <section className="w-full bg-white pb-12 sm:pb-20 lg:pb-32">
+      <section className="w-full bg-white pt-4 sm:pt-6 pb-12 sm:pb-16 lg:pb-24">
         <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Badge */}
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-badge-light-bg border border-badge-light-border text-dark text-sm font-medium mb-4 sm:mb-6">
@@ -216,8 +218,8 @@ export const Home: React.FC = () => {
           </h2>
 
           {/* Paragraph and CTA Button */}
-          <div className="flex flex-col items-start gap-6 sm:gap-8">
-            <p className="text-sm sm:text-lg lg:text-xl text-muted font-normal leading-relaxed max-w-5xl">
+          <div className="flex flex-col items-start gap-5 sm:gap-6">
+            <p className="text-sm sm:text-lg lg:text-xl text-neutral-700 font-normal leading-relaxed max-w-5xl">
               Through research, training, advisory, and policy engagement, we equip individuals and organizations with future-ready skills that bridge learning and employment. Our work advances Tech Justice and Digital Rights, promotes inclusive digital literacy, and drives policy influence and community transformation.
             </p>
 
@@ -236,7 +238,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* Where We Create Impact Section */}
-      <section className="relative w-full bg-white pb-12 sm:pb-20 lg:pb-32 overflow-visible">
+      <section className="relative w-full bg-white py-10 sm:py-16 lg:py-24 overflow-visible">
         <div className="relative max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           
           {/* SVG Background Grid lines: Extends from the top beside heading all the way down */}
@@ -261,11 +263,11 @@ export const Home: React.FC = () => {
           </div>
 
           {/* Section Header */}
-          <div className="relative z-10 mb-6 sm:mb-12 lg:mb-16">
-            <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-2 sm:mb-4">
+          <div className="relative z-10 mb-10 sm:mb-16 lg:mb-20">
+            <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-3 sm:mb-4">
               Where We Create Impact
             </h2>
-            <p className="text-sm sm:text-lg text-muted font-normal leading-relaxed max-w-2xl">
+            <p className="text-sm sm:text-lg text-neutral-700 font-normal leading-relaxed max-w-2xl">
               From training future leaders to influencing policy and powering growth across organizations.
             </p>
           </div>
@@ -289,38 +291,44 @@ export const Home: React.FC = () => {
                   >
                     {isActive ? (
                       /* Active Row Layout with Description on left and Protruding Image on the Right */
-                      <div className="relative py-5 sm:py-9 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[180px] overflow-visible">
+                      <div className="relative py-6 sm:py-10 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[190px] overflow-visible">
                         {/* Text description on the left */}
-                        <div className="max-w-xl lg:max-w-2xl pr-0 md:pr-4 w-full md:w-auto">
-                          <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2 sm:mb-2.5">
+                        <div className="max-w-2xl lg:max-w-3xl xl:max-w-4xl pr-0 md:pr-8 lg:pr-12 w-full md:w-7/12 lg:w-8/12">
+                          <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2.5 sm:mb-3">
                             {item.title}
                           </h3>
-                          <p className="text-xs sm:text-sm lg:text-[15px] text-muted font-normal leading-relaxed max-w-lg lg:max-w-xl">
+                          <p className="text-xs sm:text-sm lg:text-[15px] text-neutral-700 font-normal leading-relaxed max-w-2xl lg:max-w-3xl">
                             {item.description}
                           </p>
                         </div>
 
                         {/* Floating Image on the Right protruding above and below the background strip */}
                         <div className="hidden md:block absolute right-6 sm:right-10 lg:right-16 top-1/2 -translate-y-1/2 z-30 shrink-0 pointer-events-none">
-                          <img
-                            src={item.image}
-                            alt={item.title}
-                            className="w-[260px] sm:w-[300px] lg:w-[360px] h-[260px] sm:h-[300px] lg:h-[360px] object-cover rounded-[24px] lg:rounded-[28px] shadow-2xl transition-all duration-300"
-                          />
+                          <div className="relative w-[260px] sm:w-[300px] lg:w-[360px] h-[260px] sm:h-[300px] lg:h-[360px] rounded-[24px] lg:rounded-[28px] overflow-hidden shadow-2xl">
+                            <img
+                              src={item.image}
+                              alt={item.title}
+                              className="w-full h-full object-cover transition-all duration-300"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                          </div>
                         </div>
 
                         {/* Mobile visible image */}
                         <div className="md:hidden mt-4 w-full flex justify-center">
-                          <img
-                            src={item.image}
-                            alt={item.title}
-                            className="w-full max-w-[260px] h-auto object-cover rounded-[18px] shadow-md"
-                          />
+                          <div className="relative w-full max-w-[260px] rounded-[18px] overflow-hidden shadow-md">
+                            <img
+                              src={item.image}
+                              alt={item.title}
+                              className="w-full h-auto object-cover"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                          </div>
                         </div>
                       </div>
                     ) : (
                       /* Inactive Collapsed Row */
-                      <div className="py-4 sm:py-8 px-4 sm:px-10 flex items-center justify-between">
+                      <div className="py-5 sm:py-8 px-4 sm:px-10 flex items-center justify-between">
                         <h3 className="font-bricolage text-lg sm:text-3xl lg:text-[32px] font-medium text-dark tracking-tight">
                           {item.title}
                         </h3>
@@ -336,7 +344,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* Stats Banner Section */}
-      <section className="w-full bg-white pb-12 sm:pb-20 lg:pb-32">
+      <section className="w-full bg-white pt-6 sm:pt-10 pb-12 sm:pb-20 lg:pb-24">
         <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           <div className="w-full bg-primary rounded-[24px] sm:rounded-[40px] px-6 sm:px-12 lg:px-16 py-8 sm:py-14 lg:py-20 shadow-sm">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10 lg:gap-8 items-center text-center">
@@ -356,7 +364,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* Testimonials Section */}
-      <section className="w-full bg-white pb-16 sm:pb-24 lg:pb-32">
+      <section className="w-full bg-white pb-10 sm:pb-14 lg:pb-16">
         <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
             
@@ -377,7 +385,7 @@ export const Home: React.FC = () => {
               </h2>
 
               {/* Subheading */}
-              <p className="text-sm sm:text-lg text-muted font-normal leading-relaxed">
+              <p className="text-sm sm:text-lg text-neutral-700 font-normal leading-relaxed">
                 See what our users are saying about us!
               </p>
             </div>
@@ -424,28 +432,26 @@ export const Home: React.FC = () => {
                   </div>
 
                   {/* Navigation Buttons */}
-                  <div className="flex items-center gap-2 sm:gap-3">
+                  <div className="flex items-center gap-2.5 sm:gap-3">
                     <button
                       type="button"
                       onClick={handlePrevTestimonial}
-                      className="transition-transform duration-200 hover:scale-105 active:scale-95 cursor-pointer"
+                      className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/60 hover:border-white text-white bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer"
                       aria-label="Previous testimonial"
                     >
-                      <svg width="53" height="53" viewBox="0 0 53 53" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-9 h-9 sm:w-[53px] sm:h-[53px]">
-                        <rect width="52" height="52" rx="26" transform="matrix(-1 0 0 1 52.5 0.5)" stroke="white"/>
-                        <path d="M37.4998 27.5998L37.5 25.4H19.7113L24.0559 21.0555L22.5003 19.5L15.5 26.5L22.5003 33.5L24.0559 31.9444L19.7112 27.5999L37.4998 27.5998Z" fill="white"/>
+                      <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
                       </svg>
                     </button>
 
                     <button
                       type="button"
                       onClick={handleNextTestimonial}
-                      className="transition-transform duration-200 hover:scale-105 active:scale-95 cursor-pointer"
+                      className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white bg-white text-[#1EA359] hover:bg-white/90 flex items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer shadow-xs"
                       aria-label="Next testimonial"
                     >
-                      <svg width="53" height="53" viewBox="0 0 53 53" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-9 h-9 sm:w-[53px] sm:h-[53px]">
-                        <rect x="0.5" y="0.5" width="52" height="52" rx="26" stroke="white"/>
-                        <path d="M15.5002 27.5998L15.5 25.4H33.2887L28.9441 21.0555L30.4997 19.5L37.5 26.5L30.4997 33.5L28.9441 31.9444L33.2888 27.5999L15.5002 27.5998Z" fill="white"/>
+                      <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                       </svg>
                     </button>
                   </div>

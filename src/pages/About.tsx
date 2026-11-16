@@ -91,7 +91,7 @@ export const About: React.FC = () => {
   return (
     <div className="w-full bg-white">
       {/* Hero Section */}
-      <section className="pt-36 sm:pt-44 lg:pt-48 pb-10 sm:pb-16 lg:pb-24 max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center">
+      <section className="pt-36 sm:pt-44 lg:pt-48 pb-8 sm:pb-12 lg:pb-16 max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center">
         {/* Main Title */}
         <h1 className="font-bricolage text-3xl sm:text-5xl md:text-7xl font-bold tracking-tight text-neutral-900 leading-[1.12] text-center max-w-4xl mx-auto">
           Building Africa’s
@@ -105,7 +105,7 @@ export const About: React.FC = () => {
         </p>
 
         {/* Hero Image */}
-        <div className="mt-6 sm:mt-10 lg:mt-14 w-full rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-sm border border-neutral-100">
+        <div className="mt-6 sm:mt-10 lg:mt-12 w-full rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-sm border border-neutral-100">
           <img
             src="/images/about_hero_img.png"
             alt="Building Africa's Digital Capacity - Rise Networks AI Labs"
@@ -115,43 +115,43 @@ export const About: React.FC = () => {
       </section>
 
       {/* Mission, Vision & Commitment Section */}
-      <section className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 py-8 sm:py-16 lg:py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-start">
+      <section className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 py-8 sm:py-12 lg:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-12 items-start">
           {/* Left Column: Big Reality Statement */}
           <div className="lg:col-span-6">
-            <h2 className="font-sans text-xl sm:text-3xl lg:text-[40px] font-medium leading-[1.45] lg:leading-[1.5] text-[#141416] tracking-tight">
+            <h2 className="font-sans text-xl sm:text-3xl lg:text-[40px] font-medium leading-[1.4] lg:leading-[1.45] text-[#141416] tracking-tight">
               Rise Networks was born from a simple but urgent reality: Africa’s digital future cannot be built without ethical, inclusive and globally competitive AI talent.
             </h2>
           </div>
 
           {/* Right Column: Mission, Vision, Commitment */}
-          <div className="lg:col-span-6 flex flex-col space-y-6 sm:space-y-10 lg:space-y-12">
+          <div className="lg:col-span-6 flex flex-col space-y-5 sm:space-y-7 lg:space-y-8">
             {/* Mission */}
             <div>
-              <h3 className="font-sans text-xl sm:text-3xl font-semibold text-[#EE7747] tracking-tight mb-2 sm:mb-3">
+              <h3 className="font-sans text-xl sm:text-3xl font-semibold text-[#EE7747] tracking-tight mb-1.5 sm:mb-2">
                 Mission
               </h3>
-              <p className="font-sans text-sm sm:text-base text-neutral-600 leading-[1.75] sm:leading-[1.95]">
+              <p className="font-sans text-sm sm:text-base text-neutral-700 leading-relaxed sm:leading-[1.8]">
                 To ensure that technology becomes a tool for equity, empowerment and inclusive innovation and equip Africa’s talents and organizations with future-ready skills, advance Tech Justice and Digital Rights, influence AI policy and foster community transformation through research, training, advisory, and advocacy.
               </p>
             </div>
 
             {/* Vision */}
             <div>
-              <h3 className="font-sans text-xl sm:text-3xl font-semibold text-[#10B981] tracking-tight mb-2 sm:mb-3">
+              <h3 className="font-sans text-xl sm:text-3xl font-semibold text-[#10B981] tracking-tight mb-1.5 sm:mb-2">
                 Vision
               </h3>
-              <p className="font-sans text-sm sm:text-base text-neutral-600 leading-[1.75] sm:leading-[1.95]">
+              <p className="font-sans text-sm sm:text-base text-neutral-700 leading-relaxed sm:leading-[1.8]">
                 To become Africa’s leading hub for Artificial Intelligence talent and ethical innovation; empowering people with world-class skills, fostering inclusive opportunities and shaping a future-ready workforce and equitable futures that drives sustainable development locally and competes globally.
               </p>
             </div>
 
             {/* Our Commitment */}
             <div>
-              <h3 className="font-sans text-xl sm:text-3xl font-semibold text-[#38BDF8] tracking-tight mb-2 sm:mb-3">
+              <h3 className="font-sans text-xl sm:text-3xl font-semibold text-[#38BDF8] tracking-tight mb-1.5 sm:mb-2">
                 Our Commitment
               </h3>
-              <p className="font-sans text-sm sm:text-base text-neutral-600 leading-[1.75] sm:leading-[1.95]">
+              <p className="font-sans text-sm sm:text-base text-neutral-700 leading-relaxed sm:leading-[1.8]">
                 Rise Networks is committed to building Africa’s next generation of globally competitive AI talent by ensuring marginalized voices are actively included in the digital future, promoting privacy, freedom of expression and digital literacy, and transforming technology into a powerful tool for equitable opportunity and social empowerment, while advancing ethical innovation, strengthening cross sector collaboration, and continuously refining its objectives to drive efficient, globally relevant and sustainable impact.
               </p>
             </div>
@@ -161,7 +161,7 @@ export const About: React.FC = () => {
 
       {/* We are here for Africa Section */}
       <section
-        className="w-full bg-cover bg-center bg-no-repeat py-12 sm:py-20 lg:py-32 relative overflow-hidden"
+        className="w-full bg-cover bg-center bg-no-repeat py-12 sm:py-20 lg:py-28 relative overflow-hidden"
         style={{ backgroundImage: `url('/images/about_we_are_here_bg.png')` }}
       >
         <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
@@ -172,13 +172,13 @@ export const About: React.FC = () => {
               <br />
               for Africa
             </h2>
-            <p className="font-sans text-sm sm:text-lg text-neutral-600 font-normal leading-relaxed mt-3 sm:mt-5 max-w-xl mx-auto">
+            <p className="font-sans text-sm sm:text-lg text-neutral-700 font-normal leading-relaxed mt-3 sm:mt-5 max-w-xl mx-auto">
               We put people first, focusing on access, inclusion and real outcomes that turn learning into opportunity.
             </p>
           </div>
 
           {/* Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 max-w-6xl mx-auto mt-8 sm:mt-14 lg:mt-18">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 w-full mx-auto mt-8 sm:mt-14 lg:mt-16">
             {features.map((item, idx) => (
               <div
                 key={idx}

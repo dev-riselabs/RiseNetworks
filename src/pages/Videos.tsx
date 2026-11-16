@@ -227,11 +227,12 @@ export const Videos: React.FC = () => {
       <PageHero
         title="Watch Our Stories in Action"
         subtitle="From event highlights to powerful interviews, explore the moments that showcase our work, partnerships and impact across Africa."
+        className="!min-h-0 !pb-8 sm:!pb-12 lg:!pb-14"
       />
 
       {/* 2. Main Videos Content Section */}
-      <section id="videos-grid-section" className="py-12 sm:py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="videos-grid-section" className="pt-6 sm:pt-10 pb-12 sm:pb-16">
+        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           
           {/* Controls Bar: Search on Left, 2 Dropdowns on Right (Matches Screenshot) */}
           <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-10">
