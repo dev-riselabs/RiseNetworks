@@ -1,6 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react'
 import { PageHero } from '../components/ui/PageHero'
 import { Button } from '../components/ui/Button'
+import { CtaCard } from '../components/ui/CtaCard'
 import { InteractiveAccordion } from '../components/ui/InteractiveAccordion'
 import { InteractiveFeatureList } from '../components/ui/InteractiveFeatureList'
 
@@ -12,23 +13,23 @@ export const Partners: React.FC = () => {
   const impactCards = [
     {
       title: 'Empower\nLearners',
+      description: 'Provide access to AI, Data Science, and Emerging Tech training for underserved youth.',
       image: '/images/partner_image_1.jpg',
     },
     {
       title: 'Bridge\nInequality Gaps',
+      description: 'Ensure women, rural youth, and marginalized groups are included in the digital economy.',
       image: '/images/partner_image_2.jpg',
     },
     {
-      title: 'Strengthen\nTalent Pipelines',
+      title: 'Strengthen\nYour CSR',
+      description: 'Position your organization as a driver of innovation, inclusion, and social impact.',
       image: '/images/partner_image_3.jpg',
     },
     {
-      title: 'Drive Ethical\nAI Innovation',
+      title: 'Gain Visibility\n& Recognition',
+      description: 'Featured branding on our website, reports, events, and graduate showcase platforms.',
       image: '/images/partner_image_1.jpg',
-    },
-    {
-      title: 'Transform\nCommunities',
-      image: '/images/partner_image_2.jpg',
     },
   ]
 
@@ -79,17 +80,15 @@ export const Partners: React.FC = () => {
     {
       title: 'Partial Scholarship',
       bullets: [
-        'Co-funds tuition alongside community grants for high-potential applicants',
-        'Brand visibility across cohort graduation showcases and digital reports',
+        'Co-funds tuition (50% or more) for learners',
+        'Joint visibility with Rise Networks on reports and impact highlights',
       ],
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
     {
-      title: 'Corporate Fellowship Partner',
-      bullets: [
-        'Sponsors dedicated talent tracks with direct internship and hiring access',
-        'Custom capstone project collaboration tailored to your enterprise AI needs',
-      ],
+      title: 'AfricaNext AI Fellowship',
+      description:
+        'The AfricaNext AI Fellowship will be Africa’s most prestigious and results-driven AI leadership program, empowering a new generation to build homegrown AI solutions, deepen local language integration into global LLMs, strengthen computing power, and position Africa as a leader in global AI innovation and governance.',
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
   ]
@@ -118,7 +117,7 @@ export const Partners: React.FC = () => {
   ]
 
   return (
-    <div className="w-full bg-white pb-24 sm:pb-32">
+    <div className="w-full bg-white">
       {/* Hero Section */}
       <PageHero
         title={
@@ -201,12 +200,19 @@ export const Partners: React.FC = () => {
                   className="w-full h-full object-cover rounded-[inherit] group-hover:scale-105 transition-transform duration-500"
                 />
 
-                <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-black/75 via-black/25 to-black/60 pointer-events-none transition-opacity duration-300" />
+                <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-black/75 via-black/30 to-black/70 pointer-events-none transition-opacity duration-300" />
 
                 <div className="absolute top-0 left-0 right-0 p-8 sm:p-10 text-center z-10">
                   <h3 className="font-bricolage text-2xl sm:text-3xl lg:text-[32px] font-medium text-white leading-snug tracking-tight whitespace-pre-line drop-shadow-sm">
                     {card.title}
                   </h3>
+                </div>
+
+                {/* Floating Bottom Description Card */}
+                <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6 p-4 sm:p-5 bg-white/95 backdrop-blur-md rounded-[18px] sm:rounded-[22px] shadow-lg border border-white/80 z-10">
+                  <p className="font-sans text-xs sm:text-sm text-neutral-700 leading-relaxed font-normal">
+                    {card.description}
+                  </p>
                 </div>
               </div>
             ))}
@@ -243,14 +249,15 @@ export const Partners: React.FC = () => {
 
       {/* Sponsor the Next Generation of AI Leaders */}
       <InteractiveFeatureList
-        title="Sponsor the Next Generation of AI Leaders"
-        subtitle="Choose a partnership model that aligns with your organization's mission and goals."
+        title="Sponsor the Next Generation"
+        subtitle="Choose the level of partnership that aligns with your impact goals."
         items={sponsorshipTiers}
       />
 
       {/* Who Can Partner With Us Section (#29ABE2) */}
       <InteractiveAccordion
         title="Who Can Partner With Us?"
+        subtitle="We welcome mission aligned organizations and individuals committed to access to ethical AI education in Africa."
         image="/images/partner_who_can_partner_img.png"
         imageAlt="Who Can Partner With Us"
         items={partnerTypes}
@@ -263,23 +270,18 @@ export const Partners: React.FC = () => {
           <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-6xl font-medium text-dark tracking-tight leading-tight mb-2 sm:mb-4">
             The future starts here
           </h2>
-          <p className="font-sans text-sm sm:text-lg lg:text-xl text-muted font-normal leading-relaxed max-w-2xl mb-5 sm:mb-8">
-            Partner with us to create opportunities and scale inclusive, ethical AI education across Africa.
-          </p>
-
-          <Button
-            variant="primary"
-            size="lg"
-            rounded="full"
-            className="shadow-sm gap-2"
+          <a
+            href="mailto:people@risenetworks.org"
+            className="inline-flex items-center gap-3 sm:gap-4 font-bricolage text-2xl sm:text-4xl lg:text-5xl font-semibold text-primary hover:text-primary-hover transition-colors tracking-tight cursor-pointer group mt-2"
           >
-            <span>Partner With Us</span>
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-            </svg>
-          </Button>
+            <span className="transition-transform group-hover:translate-x-2">→</span>
+            <span>Sponsor a scholar today</span>
+          </a>
         </div>
       </section>
+
+      {/* Ready to Shape Africa's Tech Future CTA Card overlapping into Footer */}
+      <CtaCard overlapFooter={true} />
     </div>
   )
 }

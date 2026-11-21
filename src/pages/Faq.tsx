@@ -26,27 +26,27 @@ export const Faq: React.FC = () => {
         {
           question: 'Where is Rise Networks based, and do you operate beyond Nigeria?',
           answer:
-            'Rise Networks is headquartered in Lagos, Nigeria, but operates across multiple African nations through pan-African fellowships, virtual bootcamps, and regional policy advocacy networks.',
+            'Our headquarters is in Lagos, Nigeria, but we offer our courses and training virtually. However, our programs, research, and collaborations extend across Africa and globally through strategic partnerships.',
         },
         {
           question: 'How is Rise Networks different from other technology or training organizations?',
           answer:
-            'We integrate hands-on AI engineering education with tech justice, ethical governance, and real-world institutional impact, ensuring technology directly serves African development.',
+            'Unlike many training-only outfits, Rise Networks works at the intersection of research, training, policy, and advisory. We not only train AI talent but also shape frameworks, build tools, and advise diverse institutions, industries and sectors to ensure ethical, inclusive, and impactful AI adoption.',
         },
         {
           question: 'How does Rise Networks ensure ethical AI?',
           answer:
-            'We actively champion algorithmic fairness, digital rights, data sovereignty, and responsible AI frameworks across all our curricula, research initiatives, and public advisory engagements.',
+            'At Rise Networks, ethics is at the heart of our work. We embed fairness, accountability, accuracy, transparency, and inclusivity into all our AI research, training, and solutions. We also advocate for strong policies and governance frameworks to prevent bias and misuse, ensuring AI is developed responsibly.',
         },
         {
           question: 'How can organizations or governments collaborate with you?',
           answer:
-            'Institutions can partner with us on custom corporate training, research publications, digital policy consulting, tech festivals, and specialized talent development initiatives.',
+            'We welcome collaborations with organizations, institutions, and governments that want to apply data and AI for development. Partnerships may include joint research, workforce training, policy advocacy, co-created projects, or consulting. To explore opportunities, email us at comms@risenetworks.org.',
         },
         {
           question: 'How can I stay updated on Rise Networks’ opportunities?',
           answer:
-            'You can subscribe to our newsletter, follow our social media channels, and visit our Knowledge Hub regularly for new cohort announcements, research papers, and event invitations.',
+            'Subscribe to our newsletter, follow us on social media, and check our website regularly for announcements on programs, events, and new opportunities.',
         },
       ],
     },
@@ -58,37 +58,37 @@ export const Faq: React.FC = () => {
         {
           question: 'What kind of training programs does Rise Networks offer?',
           answer:
-            'We offer comprehensive programs covering Data Analytics, Machine Learning, Deep Learning, Large Language Models (LLMs), Agentic AI, AI Policy, and Digital Literacy.',
+            'We offer intensive programs in Artificial Intelligence and data, which stretch to fields in Data Science, Machine Learning, Cloud Computing, and other emerging technologies, tailored to equip learners with job-ready and innovation-driven skills. This also applies to captains of industry and professionals in diverse sectors beyond tech.',
         },
         {
           question: 'Who can join your programs?',
           answer:
-            'Our programs welcome university students, aspiring and experienced software engineers, data analysts, corporate professionals, policymakers, and civic leaders.',
+            'Our programs are open to students, university graduates, early-career professionals, entrepreneurs, organizations, and governments interested in acquiring AI and data-driven skills.',
         },
         {
           question: 'What does “Data and Artificial Intelligence for Development” mean?',
           answer:
-            'It means leveraging data science and AI technologies not just for commercial gain, but to solve urgent developmental challenges across healthcare, agriculture, education, governance, and financial inclusion.',
+            'It means using the power of AI and data technologies to solve real societal challenges such as education, health, jobs, and governance while advancing Africa’s competitiveness in the global digital economy.',
         },
         {
           question: 'Do you offer virtual or hybrid learning?',
           answer:
-            'Yes, our programs feature flexible delivery models, including 100% online cohort learning, hybrid formats, and in-person intensive labs at Rise Networks AI Labs.',
+            'Our programs are offered virtually to ensure accessibility and scalability across Nigeria and beyond — while maintaining the same high standards of learning.',
         },
         {
           question: 'How can I apply for Rise Networks’ training, fellowships, or capacity-building programs?',
           answer:
-            'Applications open periodically throughout the year. You can view active admissions on our Academy page and submit your application online with your portfolio or statement of purpose.',
+            'Applications are announced on our website and official social media channels. Interested individuals can apply online by following the instructions on each program’s call for applications.',
         },
         {
           question: 'What industries or sectors do you focus on with your AI and data programs?',
           answer:
-            'We focus on high-impact sectors including Financial Services & FinTech, Healthcare, Agriculture, Public Governance, Education, and Energy.',
+            'Our work cuts across diverse sectors, including education, health, agriculture, governance, financial inclusion, and creative industries, anywhere AI and data can accelerate human development.',
         },
         {
           question: 'What does your advisory and consulting service cover?',
           answer:
-            'Our advisory services cover AI strategy and implementation, ethical compliance, data governance frameworks, algorithmic auditing, and digital transformation roadmaps for enterprises and governments.',
+            'We support governments, corporations, and development institutions with policy design, digital transformation, workforce reskilling, AI strategy, and ethical governance frameworks.',
         },
       ],
     },
@@ -100,12 +100,12 @@ export const Faq: React.FC = () => {
         {
           question: 'How is Rise Networks contributing to building Africa’s next generation of AI talent?',
           answer:
-            'We train thousands of young Africans annually in cutting-edge AI and machine learning engineering, providing project-based fellowships, mentorship, and direct career placement pathways.',
+            'We train, mentor, and empower young Africans with technical and ethical AI skills, while creating opportunities for them to innovate and compete on a global stage.',
         },
         {
           question: 'What are some success stories or impact highlights from your work?',
           answer:
-            'To date, we have trained over 25,000 individuals, published more than 25 influential policy and research papers, and supported hundreds of alumni now working at global tech enterprises, startups, and academic institutions.',
+            'Over the years, we have trained thousands of young Nigerians, advised international organizations, contributed to policy dialogues, and launched projects that showcase Africa’s ability to lead in ethical AI and digital innovation.',
         },
       ],
     },
@@ -117,22 +117,22 @@ export const Faq: React.FC = () => {
         {
           question: 'How can I stay updated on Rise Networks’ events, projects, and opportunities?',
           answer:
-            'Join our community channels, follow our social handles, and subscribe to our newsletter for early access to tech festivals, hackathons, and research release webinars.',
+            'Follow us on our official social media handles and subscribe to our newsletter via our website to receive updates.',
         },
         {
           question: 'Do you provide scholarships, grants, or financial aid for your programs?',
           answer:
-            'Yes, we collaborate with philanthropic foundations, corporate sponsors, and international development agencies to offer merit-based and need-based scholarships.',
+            'Yes, some of our programs are fully or partially funded through scholarships and partnerships to ensure inclusivity for talented individuals who may lack financial resources.',
         },
         {
           question: 'How can individuals or organizations support Rise Networks’ mission?',
           answer:
-            'You can support us by becoming an industry mentor, sponsoring a student cohort or scholarship, collaborating on research, or providing computing resources and project opportunities.',
+            'You can support by participating in our events, sponsoring our programs, offering financial support, subscribing to our Newsletter or amplifying our initiatives on your media platforms to reach more people. Please send an email to comms@risenetworks.org to start the process.',
         },
         {
           question: 'Who should I contact for media, speaking engagements, or press inquiries?',
           answer:
-            'For press, keynote speaking requests, and media interviews, please reach out to our communications desk at people@risenetworks.org.',
+            'Please reach out to our communications team via comms@risenetworks.org.',
         },
       ],
     },

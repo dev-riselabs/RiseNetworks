@@ -123,17 +123,17 @@ export const AiForEducationTownhall: React.FC = () => {
     {
       title: 'Expand Access and Quality',
       description:
-        'Explore how AI can improve access to education, enhance learning outcomes, and promote equity across Africa.',
+        'To examine how AI can bridge gaps in access, quality and equity in African education.',
     },
     {
       title: 'Reimagine the Classroom',
       description:
-        'Discover innovative AI tools, personalized learning assistants, and intelligent tutoring systems tailored for African classrooms.',
+        'To highlight opportunities for reimagining the classroom experience from traditional chalkboards to intelligent, adaptive learning systems.',
     },
     {
       title: 'Build Strategic Partnerships',
       description:
-        'Connect policymakers, tech leaders, academic institutions, and development partners to fund and scale impactful education solutions.',
+        'To foster cross-sector partnerships that ensure Africa’s learners are not left behind in the global digital revolution.',
     },
   ]
 

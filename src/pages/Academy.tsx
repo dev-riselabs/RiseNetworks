@@ -1,12 +1,14 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { Button } from '../components/ui/Button'
+import { CtaCard } from '../components/ui/CtaCard'
 import { InteractiveAccordion } from '../components/ui/InteractiveAccordion'
 import { InteractiveFeatureList, type InteractiveItem } from '../components/ui/InteractiveFeatureList'
 
 interface EligibilityCriterion {
   id: number
   description: string
+  image: string
 }
 
 interface FaqItem {
@@ -25,21 +27,19 @@ export const Academy: React.FC = () => {
   // Scholarship Categories items for InteractiveFeatureList
   const scholarshipCategories: InteractiveItem[] = [
     {
-      title: 'Merit Fellowship',
-      description:
-        'Awarded to exceptional applicants with strong academic performance, professional excellence, or clear innovation potential and a commitment to impact.',
+      title: 'Full Scholarship',
+      description: '100% tuition covered for selected high-potential learners.',
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
     {
       title: 'Partial Scholarship',
-      description:
-        'Provides partial tuition coverage for high-potential candidates to subsidize intensive hands-on AI and engineering tracks.',
+      description: '50% tuition covered for qualified candidates across technical and professional tracks.',
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
     {
-      title: 'Full Scholarship',
+      title: 'Merit Fellowship',
       description:
-        'Offers 100% tuition coverage, mentorship, and learning resource access for underrepresented talent with high commitment.',
+        'For exceptional applicants showing outstanding academic/professional performance or innovation potential.',
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
   ]
@@ -50,21 +50,25 @@ export const Academy: React.FC = () => {
       id: 1,
       description:
         'Are between 18 and 35 years old, with exceptions considered for professionals with demonstrated need',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
     {
       id: 2,
       description:
         'Show a strong interest in Artificial Intelligence, Data, and Emerging Technologies',
+      image: '/images/programs_1.jpg',
     },
     {
       id: 3,
       description:
-        'Commit to actively participating in training sessions, project milestones, and applying acquired skills for socio-economic impact',
+        'Commit to completing the program and applying their knowledge for social or economic impact',
+      image: '/images/programs_2.jpg',
     },
     {
       id: 4,
       description:
         'Demonstrate passion for community problem-solving and ethical technology adoption across Africa',
+      image: '/images/scholarship_eligibility_img.jpg',
     },
   ]
 
@@ -72,27 +76,27 @@ export const Academy: React.FC = () => {
     {
       title: 'Complete the Application Form',
       description:
-        'Fill out the online application form with your personal background, educational qualifications, and preferred track.',
+        'Cutting-edge AI, Machine Learning, and Data Science programs aligned with international standards.',
     },
     {
       title: 'Submit a Statement of Purpose',
       description:
-        "Share why you want to learn AI/Tech and how you'll use it to impact your community. (500 words max)",
+        'Tell us why you want to learn AI/Tech and how you plan to use it to impact your community. (500 words max)',
     },
     {
       title: 'Provide Supporting Documents',
       description:
-        'Upload your academic transcripts, updated CV/Resume, and a valid national ID for identity and eligibility verification.',
+        'Upload your supporting documents (ID, proof of residence, or recommendation letter).',
     },
     {
       title: 'Attend a Virtual Interview',
       description:
-        'Participate in a short interactive discussion with our admissions committee and technical evaluation team.',
+        'Participate in a short virtual interview with our admissions panel (shortlisted applicants only).',
     },
     {
       title: 'Receive Your Award Decision',
       description:
-        'Get notified of your scholarship acceptance status, cohort schedule, and onboarding orientation package.',
+        'Successful applicants notified via email with onboarding and cohort details.',
     },
   ]
 
@@ -100,22 +104,22 @@ export const Academy: React.FC = () => {
     {
       question: 'How many scholarships are available?',
       answer:
-        'The number of scholarships varies by cohort and sponsor partnerships. Each cohort awards hundreds of fully and partially funded seats across multiple tracks.',
+        'Slots are limited each cohort, based on available funding and partnerships.',
     },
     {
       question: 'Can I apply for more than one course?',
       answer:
-        'We recommend applying for the track that best aligns with your background and career goals. However, applicants can specify secondary preferences on the application form.',
+        'You may apply for multiple courses, but scholarships are usually granted for one course per learner.',
     },
     {
       question: 'Do I need prior tech knowledge?',
       answer:
-        'Beginner tracks do not require prior programming knowledge, but intermediate and advanced tracks (such as ML and LLM Engineering) require foundational knowledge in math or programming.',
+        'Not always. Some courses are beginner-friendly, while others require basic coding or STEM background.',
     },
     {
       question: 'What is expected of scholarship recipients?',
       answer:
-        'Recipients are expected to maintain an 85%+ attendance rate, complete capstone projects, engage in peer mentorship, and participate in community impact initiatives.',
+        'Commitment to complete the course, actively participate, and give back through community projects or peer support.',
     },
   ]
 
@@ -239,7 +243,7 @@ export const Academy: React.FC = () => {
               >
                 {/* Background Image */}
                 <img
-                  src="/images/scholarship_eligibility_img.jpg"
+                  src={item.image}
                   alt="Rise Networks Scholarship Eligibility"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -363,11 +367,11 @@ export const Academy: React.FC = () => {
         </div>
       </section>
 
-      {/* Change the Future CTA Section */}
-      <section className="w-full bg-white py-12 sm:py-20 lg:py-28 text-center">
+      {/* The Future Starts Here CTA Section */}
+      <section className="w-full bg-white py-12 sm:py-20 lg:py-24 text-center">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="font-bricolage text-3xl sm:text-4xl lg:text-5xl font-medium text-dark tracking-tight mb-4 sm:mb-6">
-            Change the Future.
+            The future starts here
           </h2>
           <Link
             to="/partners"
@@ -378,6 +382,9 @@ export const Academy: React.FC = () => {
           </Link>
         </div>
       </section>
+
+      {/* Ready to Shape Africa's Tech Future CTA Card overlapping into Footer */}
+      <CtaCard overlapFooter={true} />
     </div>
   )
 }
