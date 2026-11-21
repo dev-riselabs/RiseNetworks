@@ -77,14 +77,14 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                   {isActive ? (
                     /* Active Row Layout with Description/Bullets on left and Protruding Image on the Right */
                     <div className="relative py-5 sm:py-9 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[180px] overflow-visible">
-                      {/* Text content on the left */}
-                      <div className="max-w-2xl lg:max-w-3xl xl:max-w-4xl pr-0 md:pr-8 lg:pr-12 w-full md:w-7/12 lg:w-8/12">
+                      {/* Text content on the left — constrained so floating image never overlaps text */}
+                      <div className="w-full md:max-w-[calc(100%-300px)] lg:max-w-[calc(100%-430px)] pr-0 md:pr-6">
                         <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2 sm:mb-3">
                           {item.title}
                         </h3>
 
                         {item.description && (
-                          <p className="text-xs sm:text-sm lg:text-[15px] text-neutral-700 font-normal leading-relaxed max-w-2xl lg:max-w-3xl">
+                          <p className="text-xs sm:text-sm lg:text-[15px] text-neutral-700 font-normal leading-relaxed">
                             {item.description}
                           </p>
                         )}

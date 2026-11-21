@@ -1,5 +1,6 @@
 import React from 'react'
 import { PageHero } from '../components/ui/PageHero'
+import { CtaCard } from '../components/ui/CtaCard'
 import { InteractiveAccordion, type AccordionItem } from '../components/ui/InteractiveAccordion'
 
 // 1. Applied & Impactful Research Items
@@ -7,17 +8,17 @@ const APPLIED_RESEARCH_ITEMS: AccordionItem[] = [
   {
     title: 'Real-World Problem Solving',
     description:
-      'Develop AI solutions addressing Africa’s most pressing challenges, focused on practical, community-centered outcomes.',
+      'Conduct research addressing Africa’s most pressing challenges, delivering practical, community-focused AI solutions across our six core focus areas.',
   },
   {
     title: 'Collaborative Innovation',
     description:
-      'Partner with global universities, technology leaders, and regional research institutes to co-develop breakthrough AI models.',
+      'Partner with universities, research institutes, and industry leaders to integrate diverse expertise into cutting-edge AI projects.',
   },
   {
     title: 'Data-Driven Insights',
     description:
-      'Harness rich local data to generate predictive intelligence that empowers decision-makers across industries and public institutions.',
+      'Employ ethical, responsible data practices to inform research, model solutions, and guide policy and program development.',
   },
 ]
 
@@ -26,17 +27,17 @@ const EXPERIENTIAL_EDUCATION_ITEMS: AccordionItem[] = [
   {
     title: 'Integrated Academic & Professional Program',
     description:
-      'Offer world-class curricula, workshops, bootcamps, and certifications in AI and Data Science for learners and professionals.',
+      'Develop world-class curricula, workshops, bootcamps, and certification programs in AI and Data Science for students and professionals.',
   },
   {
     title: 'Hands-On Learning',
     description:
-      'Provide immersive project-based experiences, GPU lab access, and real datasets so learners build production-ready AI solutions.',
+      'Embed design projects, case studies, and real-world problem-solving into every program, ensuring knowledge is directly applicable.',
   },
   {
     title: 'Empowering Stakeholders',
     description:
-      'Equip educators, executives, and public servants with the technical literacy and strategic insight to lead in the AI era.',
+      'Equip communities, institutions, and professionals with the skills, tools, and resources to leverage AI responsibly and effectively.',
   },
 ]
 
@@ -45,17 +46,17 @@ const STRATEGIC_PARTNERSHIPS_ITEMS: AccordionItem[] = [
   {
     title: 'Government & NGO Collaboration',
     description:
-      'Co-create strategies with policymakers and organizations to embed AI into regional and national development agendas.',
+      'Advise and co-create strategies with policymakers and development organizations to embed AI into national and regional agendas.',
   },
   {
     title: 'Private Sector Engagement',
     description:
-      'Partner with enterprise leaders and tech companies to align skills, catalyze investments, and build commercial AI applications.',
+      'Partner with forward-thinking companies to deploy responsible AI solutions that drive social and economic impact.',
   },
   {
     title: 'Ethical AI Advocacy',
     description:
-      'Promote inclusive standards, data privacy, and ethical frameworks that champion fairness, transparency, and human rights.',
+      'Promote inclusive, transparent, and ethical AI practices, ensuring responsible data use and AI development across Africa.',
   },
 ]
 
@@ -64,17 +65,17 @@ const COMMUNITY_NARRATIVE_ITEMS: AccordionItem[] = [
   {
     title: 'AI Practitioner Networks',
     description:
-      'Foster vibrant hubs of engineers, researchers, and data enthusiasts collaborating on real-world challenges.',
+      'Build vibrant communities of AI professionals across Nigeria to share expertise and collaborate on projects.',
   },
   {
     title: 'Democratizing AI Knowledge',
     description:
-      'Use accessible channels to educate, inform, and engage the public on AI adoption.',
+      'Leverage accessible channels to educate, inform, and engage the public, shaping informed narratives around AI and technology adoption.',
   },
   {
     title: 'Storytelling for Impact',
     description:
-      'Amplify transformative African AI stories, highlighting local innovations and positive societal change.',
+      'Use research-backed stories and evidence-based communications to influence perceptions, policy, and practice.',
   },
 ]
 
@@ -83,23 +84,23 @@ const IDEA_ITEMS: AccordionItem[] = [
   {
     title: 'Equitable AI Development',
     description:
-      'Ensure artificial intelligence tools and technologies are designed to eliminate algorithmic bias and serve underrepresented communities equitably.',
+      'Design programs, projects, and research that mitigate bias and ensure fairness across all interventions.',
   },
   {
     title: 'Diverse & Inclusive Ecosystem',
     description:
-      'Champion women in AI, regional minority groups, and youth across grassroots ecosystems to participate actively in the digital economy.',
+      'Foster environments where all voices—regardless of gender, ethnicity, socioeconomic status, or religion—are heard, respected, and celebrated.',
   },
   {
     title: 'Empowerment & Growth',
     description:
-      'Enable participants to innovate, take informed risks, and thrive while embedding equality and justice in every initiative.',
+      'Enable participants to take informed risks, innovate, and thrive while embedding principles of equality, justice, and opportunity in every initiative.',
   },
 ]
 
 export const GlobalAiLeadership: React.FC = () => {
   return (
-    <div className="w-full bg-white pb-20 sm:pb-28">
+    <div className="w-full bg-white">
       {/* 1. Page Hero Section */}
       <PageHero
         title={
@@ -192,6 +193,9 @@ export const GlobalAiLeadership: React.FC = () => {
         defaultIndex={2}
         autoPlayInterval={5000}
       />
+
+      {/* 7. Ready to Shape Africa's Tech Future CTA Card overlapping into Footer */}
+      <CtaCard overlapFooter={true} />
     </div>
   )
 }

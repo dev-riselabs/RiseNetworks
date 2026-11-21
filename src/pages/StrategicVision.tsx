@@ -17,19 +17,19 @@ export const StrategicVision: React.FC = () => {
 
   const problems = [
     {
-      title: 'The Knowledge Gap & Talent Depth',
+      title: 'Knowledge Gap & Talent Depth',
       description:
-        'We bridge this gap by delivering advanced, practical training in AI engineering, data modeling, AI storytelling, governance, ethics, and applied AI for business and public systems, cultivating leaders capable of building and scaling real solutions.',
+        'Many individuals and organizations have a superficial understanding of AI, often limited to popular tools like ChatGPT. We bridge this gap by providing deep, practical insights into AI technologies, applications, and strategies, empowering learners to move from curiosity to mastery. AI requires specialized expertise across areas such as AI engineering, data modelling, AI storytelling, ethics, and applied AI for governance and business. Our programs cultivate high-level talent capable of driving innovation and leading AI initiatives across sectors.',
     },
     {
       title: 'Sustainable Digital Transformation',
       description:
-        'We empower organizations and institutions to adopt AI responsibly and effectively, streamlining legacy operations and driving sustainable socio-economic growth across sectors.',
+        'We balance the rapid development of young tech-savvy professionals with the guidance and operational support of mid-level managers. This ensures both robust skill acquisition and sustainable organizational implementation of AI initiatives.',
     },
     {
       title: 'Limited Government AI Literacy',
       description:
-        'We equip policymakers, civil servants, and institutional leaders with the strategic knowledge required to formulate responsible AI regulations and drive public-sector innovation.',
+        'Limited AI literacy within the public sector often hinders effective policy and service delivery. Rise Networks upskills government officials, regulators, and public servants to understand, implement, and govern AI responsibly, ensuring public institutions can harness AI’s potential ethically and effectively.',
     },
   ]
 
@@ -37,19 +37,19 @@ export const StrategicVision: React.FC = () => {
     {
       title: 'Building a Globally Competitive Workforce',
       description:
-        "Preparing Africa's youth and professionals with world class AI skills aligned with international standards.",
+        'We prepare Africa’s youth and professionals with world-class AI skills that meet international standards.',
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
     {
       title: 'Advancing Ethical & Sustainable AI',
       description:
-        'Promoting responsible, transparent, and fair AI policies that protect digital rights and foster equitable development.',
+        'Our work promotes responsible AI adoption, ensuring technology benefits society without compromising ethics or sustainability.',
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
     {
       title: 'Fostering Cross-Sector Collaboration',
       description:
-        'Uniting academia, industry pioneers, governments, and global technology innovators to build resilient ecosystems.',
+        'By connecting industry, government, academia, and civil society, we drive inclusive AI adoption that creates meaningful societal impact.',
       image: '/images/partner_sponsor_the_next_gen_img.png',
     },
   ]
@@ -65,19 +65,19 @@ export const StrategicVision: React.FC = () => {
       id: 2,
       description:
         'Deliver structured, high-quality programs for students, managers, policymakers, and civil society leaders.',
-      image: '/images/scholarship_eligibility_img.jpg',
+      image: '/images/programs_1.jpg',
     },
     {
       id: 3,
       description:
         'Position Rise Networks as a premier continental authority on ethical AI governance, tech policy and sovereign systems.',
-      image: '/images/scholarship_eligibility_img.jpg',
+      image: '/images/programs_2.jpg',
     },
     {
       id: 4,
       description:
         'Cultivate homegrown innovation labs and sovereign data infrastructure across key African growth sectors.',
-      image: '/images/scholarship_eligibility_img.jpg',
+      image: '/images/partner_image_1.jpg',
     },
   ]
 
@@ -136,7 +136,7 @@ export const StrategicVision: React.FC = () => {
       {/* The Problems We Address Section */}
       <InteractiveAccordion
         title="The Problems We Address"
-        image="/images/scholarship_how_to_appply.png"
+        image="/images/partner_who_can_partner_img.png"
         imageAlt="The Problems We Address"
         items={problems}
         activeBgColor="bg-program-pillar-active"

@@ -186,20 +186,22 @@ export const Home: React.FC = () => {
             remain our foremost priority.
           </h2>
 
-          {/* Logos Row */}
-          <div className="flex flex-wrap items-center justify-between gap-8 sm:gap-12 lg:gap-16">
-            {partners.map((partner) => (
-              <div
-                key={partner.name}
-                className="flex items-center justify-center transition-all duration-300 hover:scale-105"
-              >
-                <img
-                  src={partner.logo}
-                  alt={partner.name}
-                  className={`${partner.heightClass} w-auto object-contain`}
-                />
-              </div>
-            ))}
+          {/* Logos Carousel */}
+          <div className="relative w-full overflow-hidden py-2">
+            <div className="animate-marquee flex items-center gap-12 sm:gap-16 lg:gap-24">
+              {[...partners, ...partners, ...partners].map((partner, idx) => (
+                <div
+                  key={`${partner.name}-${idx}`}
+                  className="shrink-0 flex items-center justify-center transition-all duration-300 hover:scale-105 px-2"
+                >
+                  <img
+                    src={partner.logo}
+                    alt={partner.name}
+                    className={`${partner.heightClass} w-auto object-contain select-none`}
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -292,12 +294,12 @@ export const Home: React.FC = () => {
                     {isActive ? (
                       /* Active Row Layout with Description on left and Protruding Image on the Right */
                       <div className="relative py-6 sm:py-10 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[190px] overflow-visible">
-                        {/* Text description on the left */}
-                        <div className="max-w-2xl lg:max-w-3xl xl:max-w-4xl pr-0 md:pr-8 lg:pr-12 w-full md:w-7/12 lg:w-8/12">
+                        {/* Text description on the left — constrained so floating image never overlaps text */}
+                        <div className="w-full md:max-w-[calc(100%-300px)] lg:max-w-[calc(100%-430px)] pr-0 md:pr-6">
                           <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2.5 sm:mb-3">
                             {item.title}
                           </h3>
-                          <p className="text-xs sm:text-sm lg:text-[15px] text-neutral-700 font-normal leading-relaxed max-w-2xl lg:max-w-3xl">
+                          <p className="text-xs sm:text-sm lg:text-[15px] text-neutral-700 font-normal leading-relaxed">
                             {item.description}
                           </p>
                         </div>

@@ -4,7 +4,7 @@ import { Button } from '../ui/Button'
 
 export const NavBar: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const [meetRiseOpen, setMeetRiseOpen] = useState(false)
+  const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null)
   const location = useLocation()
 
   // Close mobile menu whenever location changes
@@ -25,28 +25,43 @@ export const NavBar: React.FC = () => {
   }, [mobileMenuOpen])
 
   const meetRiseDropdown = [
-    { label: 'About Us', href: '/about-us', description: 'Our history, mission, vision and leadership' },
-    { label: 'Awards & Recognition', href: '/awards', description: 'Global and continental honors celebrating our innovation and impact' },
-    { label: 'Global AI Leadership', href: '/global-ai-leadership', description: 'Our framework for global AI leadership and sovereign impact' },
-    { label: 'Our Research', href: '/research', description: 'Interdisciplinary research in AI ethics, governance and human development' },
-    { label: 'Strategic Vision', href: '/strategic-vision', description: 'Strategic vision and futuristic outlook' },
-    { label: 'Events & Convenings', href: '/events', description: 'Townhalls, masterclasses, summits and tech festivals' },
-    { label: 'Photos & Gallery', href: '/photos', description: 'Moments and visual highlights of our impact across Africa' },
-    { label: 'Media Releases', href: '/media-releases', description: 'Official announcements, newsroom and press statements' },
-    { label: 'Videos & Stories', href: '/videos', description: 'Watch our impact, event highlights and interviews in action' },
-    { label: 'Our Projects', href: '/projects', description: 'AI systems, research platforms and policy initiatives' },
-    { label: 'Insights & Articles', href: '/articles', description: 'Research papers, AI policy insights and articles' },
+    { label: 'Our Story', href: '/about-us', description: 'Our history, mission, vision and leadership' },
+    { label: 'Strategic Vision & Futuristic Outlook', href: '/strategic-vision', description: 'Strategic vision and 2–5 year futuristic outlook' },
+    { label: 'The Rise Networks Framework for Global AI Leadership', href: '/global-ai-leadership', description: 'Our framework for global AI leadership and sovereign impact' },
     { label: 'Why Rise Networks', href: '/why-rise-networks', description: 'What sets our AI leadership and impact apart' },
-    { label: 'Our Partners', href: '/partners', description: 'Collaborate and sponsor the next generation' },
+    { label: 'Awards & Recognition', href: '/awards', description: 'Global and continental honors celebrating our impact' },
     { label: 'FAQs', href: '/faq', description: 'Answers to frequently asked questions' },
+  ]
+
+  const whatWeDoDropdown = [
+    { label: 'Programs at Rise Networks', href: '/programs', description: 'Technical, professional, policy and social impact programs' },
+    { label: 'Governance', href: '/governance', description: 'Strengthening governance systems and responsible digital transformation' },
+    { label: 'Our Projects', href: '/projects', description: 'Applied AI systems, research platforms and policy initiatives' },
+    { label: 'AI for Education Townhall Series', href: '/townhall', description: 'Reimagining classrooms, learning and education policy with AI' },
+    { label: 'AI for Industries and Sectors Town Hall Series', href: '/ai-for-industries', description: 'Cross-sector dialogues on enterprise and industrial AI adoption' },
+    { label: 'Events & Convenings', href: '/events', description: 'Townhalls, masterclasses, summits and tech festivals' },
+  ]
+
+  const knowledgeHubDropdown = [
+    { label: 'Insights & Articles', href: '/articles', description: 'In-depth AI policy insights, blog posts and articles' },
+    { label: 'Our Research', href: '/research', description: 'Interdisciplinary research in AI ethics, governance and development' },
+    { label: 'Photos & Gallery', href: '/photos', description: 'Moments and visual highlights of our impact across Africa' },
+    { label: 'Videos & Stories', href: '/videos', description: 'Watch our impact, event highlights and interviews in action' },
+    { label: 'Media Releases', href: '/media-releases', description: 'Official announcements, newsroom and press statements' },
+  ]
+
+  const getInTouchDropdown = [
+    { label: 'Contact Us', href: '/contact', description: 'Reach out to our team for inquiries and support' },
+    { label: 'Partner With Us', href: '/partners', description: 'Collaborate with us and sponsor the next generation' },
     { label: 'Support & Donate', href: '/donate', description: 'Empower Africa’s next generation of AI leaders' },
   ]
 
   const navLinks = [
     { label: 'Meet Rise', href: '/about-us', hasDropdown: true, subLinks: meetRiseDropdown },
-    { label: 'What we do', href: '/programs', hasDropdown: false },
+    { label: 'What We Do', href: '/programs', hasDropdown: true, subLinks: whatWeDoDropdown },
     { label: 'Academy', href: '/academy', hasDropdown: false },
-    { label: 'Contact', href: '/contact', hasDropdown: false },
+    { label: 'Knowledge Hub', href: '/articles', hasDropdown: true, subLinks: knowledgeHubDropdown },
+    { label: 'Get in Touch', href: '/contact', hasDropdown: true, subLinks: getInTouchDropdown },
   ]
 
   return (
@@ -90,36 +105,42 @@ export const NavBar: React.FC = () => {
                     </svg>
                   </button>
 
-                  {/* Desktop Dropdown Menu - 2-Column Grid */}
-                  <div className="absolute top-full -left-4 pt-2.5 w-[580px] lg:w-[620px] opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 ease-out z-50">
+                  {/* Desktop Dropdown Menu */}
+                  <div
+                    className={`absolute top-full pt-2.5 ${
+                      link.subLinks.length <= 3
+                        ? 'left-0 w-[320px]'
+                        : link.label === 'Knowledge Hub'
+                          ? 'right-0 w-[560px] lg:w-[600px]'
+                          : '-left-4 w-[580px] lg:w-[620px]'
+                    } opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 ease-out z-50`}
+                  >
                     <div className="bg-white/95 backdrop-blur-2xl rounded-3xl shadow-2xl shadow-neutral-900/15 border border-neutral-100/90 p-3 sm:p-4">
-                      <div className="grid grid-cols-2 gap-2">
-                        {link.subLinks
-                          .filter((sub) => sub.href !== '/donate')
-                          .map((sub) => {
-                            const isSubActive = location.pathname === sub.href
-                            return (
-                              <Link
-                                key={sub.label}
-                                to={sub.href}
-                                className={`p-3 rounded-2xl transition-all duration-150 flex flex-col group/item ${
-                                  isSubActive
-                                    ? 'bg-primary/10 text-primary font-medium'
-                                    : 'hover:bg-neutral-50/90 text-dark hover:text-primary'
-                                }`}
-                              >
-                                <span className="font-semibold text-sm flex items-center justify-between">
-                                  <span>{sub.label}</span>
-                                  <span className="opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all duration-150 text-xs text-primary font-bold">
-                                    →
-                                  </span>
+                      <div className={`grid ${link.subLinks.length <= 3 ? 'grid-cols-1' : 'grid-cols-2'} gap-2`}>
+                        {link.subLinks.map((sub) => {
+                          const isSubActive = location.pathname === sub.href
+                          return (
+                            <Link
+                              key={sub.label}
+                              to={sub.href}
+                              className={`p-3 rounded-2xl transition-all duration-150 flex flex-col group/item ${
+                                isSubActive
+                                  ? 'bg-primary/10 text-primary font-medium'
+                                  : 'hover:bg-neutral-50/90 text-dark hover:text-primary'
+                              }`}
+                            >
+                              <span className="font-semibold text-sm flex items-center justify-between gap-2">
+                                <span className="leading-snug">{sub.label}</span>
+                                <span className="opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all duration-150 text-xs text-primary font-bold shrink-0">
+                                  →
                                 </span>
-                                <span className="text-xs text-muted font-normal mt-0.5 line-clamp-1">
-                                  {sub.description}
-                                </span>
-                              </Link>
-                            )
-                          })}
+                              </span>
+                              <span className="text-xs text-muted font-normal mt-0.5 line-clamp-1">
+                                {sub.description}
+                              </span>
+                            </Link>
+                          )
+                        })}
                       </div>
                     </div>
                   </div>
@@ -211,11 +232,14 @@ export const NavBar: React.FC = () => {
                   (link.subLinks && link.subLinks.some((sub) => location.pathname === sub.href))
 
                 if (link.subLinks) {
+                  const isDropdownOpen = openMobileDropdown === link.label
                   return (
                     <div key={link.label} className="flex flex-col rounded-2xl overflow-hidden transition-colors">
                       <button
                         type="button"
-                        onClick={() => setMeetRiseOpen((prev) => !prev)}
+                        onClick={() =>
+                          setOpenMobileDropdown((prev) => (prev === link.label ? null : link.label))
+                        }
                         className={`w-full flex items-center justify-between px-4 py-3 rounded-2xl text-base font-medium transition-all ${
                           isParentActive
                             ? 'bg-primary/10 text-primary font-semibold'
@@ -232,7 +256,7 @@ export const NavBar: React.FC = () => {
                         </div>
                         <div
                           className={`w-7 h-7 rounded-full flex items-center justify-center transition-all duration-200 ${
-                            meetRiseOpen
+                            isDropdownOpen
                               ? 'rotate-180 bg-primary/15 text-primary'
                               : 'bg-neutral-100 text-neutral-500'
                           }`}
@@ -243,7 +267,7 @@ export const NavBar: React.FC = () => {
                         </div>
                       </button>
 
-                      {meetRiseOpen && (
+                      {isDropdownOpen && (
                         <div className="mt-1 mb-2 ml-2 sm:ml-4 pl-3 sm:pl-3.5 border-l-2 border-primary/30 grid grid-cols-1 sm:grid-cols-2 gap-1.5 py-1 animate-mobile-menu">
                           {link.subLinks.map((sub) => {
                             const isSubActive = location.pathname === sub.href

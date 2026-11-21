@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { PageHero } from '../components/ui/PageHero'
+import { CtaCard } from '../components/ui/CtaCard'
 
 interface FaqItem {
   question: string
@@ -284,6 +285,9 @@ export const Faq: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Ready to Shape Africa's Tech Future CTA Card overlapping into Footer */}
+      <CtaCard overlapFooter={true} />
     </div>
   )
 }

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 export const Footer: React.FC = () => {
   const meetRiseLinks = [
-    { label: 'About Us', href: '/about-us' },
+    { label: 'Our Story', href: '/about-us' },
     { label: 'Awards & Recognition', href: '/awards' },
     { label: 'Why Rise Networks', href: '/why-rise-networks' },
     { label: 'FAQs', href: '/faq' },
@@ -12,43 +12,33 @@ export const Footer: React.FC = () => {
   ]
 
   const whatWeDoLinks = [
-    { label: 'Operational Focus Areas', href: '/programs' },
+    { label: 'Programs at Rise Networks', href: '/programs' },
     { label: 'Our Projects', href: '/projects' },
-    { label: 'Our Program Pillars', href: '/programs' },
+    { label: 'Governance', href: '/governance' },
+    { label: 'AI for Education Townhall Series', href: '/townhall' },
+    { label: 'AI for Industries and Sectors Town Hall Series', href: '/ai-for-industries' },
     { label: 'Events [Trainings, Workshops, Webinars]', href: '/events' },
-    { label: 'Africa Next AI Fellowship', href: '/programs' },
-    { label: 'Makemation AI Tech Festivals', href: '/events' },
   ]
 
   const techAcademyLinks = [
-    { label: 'Technical Programs', href: '/programs' },
-    { label: 'Professional Programs', href: '/programs' },
-    { label: 'Policy & Social Impact Programs', href: '/programs' },
-    { label: 'Rise Networks AI Lab', href: '/programs' },
-    { label: 'Scholarship', href: '/programs' },
+    { label: 'Academy & Scholarships', href: '/academy' },
   ]
 
   const knowledgeHubLinks = [
-    { label: 'Blog', href: '/articles' },
     { label: 'Insights & Articles', href: '/articles' },
-    { label: 'Research Papers', href: '/articles' },
-    { label: 'Newsletters', href: '/articles' },
-    { label: 'Research & Advisory', href: '/articles' },
+    { label: 'Research', href: '/research' },
   ]
 
   const getInTouchLinks = [
     { label: 'Partner With Us', href: '/partners' },
     { label: 'Support & Donate', href: '/donate' },
-    { label: 'Become a Mentor', href: '#' },
-    { label: 'Volunteer', href: '#' },
-    { label: 'Careers', href: '#' },
-    { label: 'Contact Form', href: '#' },
+    { label: 'Contact Us', href: '/contact' },
   ]
 
   const newsroomLinks = [
     { label: 'Photos', href: '/photos' },
     { label: 'Videos', href: '/videos' },
-    { label: 'Media Release', href: '/media-releases' },
+    { label: 'Media Releases', href: '/media-releases' },
   ]
 
   return (

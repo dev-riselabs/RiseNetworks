@@ -46,9 +46,6 @@ const App = () => {
             <Route path="/partners" element={<Partners />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/awards" element={<Awards />} />
-            <Route path="/award" element={<Awards />} />
-            <Route path="/awards-and-recognition" element={<Awards />} />
-            <Route path="/award-recognition" element={<Awards />} />
             <Route path="/governance" element={<Governance />} />
             <Route path="/townhall" element={<AiForEducationTownhall />} />
             <Route path="/ai-for-industries" element={<AiForIndustriesTownhall />} />
@@ -63,16 +60,9 @@ const App = () => {
             <Route path="/projects/:id" element={<ProjectDetail />} />
             <Route path="/photos" element={<Photos />} />
             <Route path="/photos/:id" element={<PhotoDetail />} />
-            <Route path="/gallery" element={<Photos />} />
-            <Route path="/gallery/:id" element={<PhotoDetail />} />
             <Route path="/media-releases" element={<MediaReleases />} />
             <Route path="/media-releases/:id" element={<MediaReleaseDetail />} />
-            <Route path="/media-release" element={<MediaReleases />} />
-            <Route path="/media-release/:id" element={<MediaReleaseDetail />} />
-            <Route path="/press" element={<MediaReleases />} />
-            <Route path="/press/:id" element={<MediaReleaseDetail />} />
             <Route path="/videos" element={<Videos />} />
-            <Route path="/stories" element={<Videos />} />
           </Routes>
         </Suspense>
       </Layout>

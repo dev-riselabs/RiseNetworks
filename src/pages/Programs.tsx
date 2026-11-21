@@ -1,10 +1,12 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { PageHero } from '../components/ui/PageHero'
+import { CtaCard } from '../components/ui/CtaCard'
 import { InteractiveAccordion } from '../components/ui/InteractiveAccordion'
 import { InteractiveFeatureList, type InteractiveItem } from '../components/ui/InteractiveFeatureList'
 
 interface ProgramTrackCard {
   title: string
+  description: string
   image: string
 }
 
@@ -18,27 +20,27 @@ export const Programs: React.FC = () => {
     {
       title: 'AI Skills Development & Inclusive Workforce Transformation',
       description:
-        'Equipping youth, women, and professionals across Africa with future-ready technical skills in machine learning, data engineering, and generative AI.',
+        'We equip Nigerian youth, graduates, and professionals with cutting-edge AI, Machine Learning, and Data Science skills that are locally relevant and globally competitive. Our programs bridge academic knowledge with practical, market-ready expertise while preparing participants with soft skills in leadership, teamwork, and communication. We also champion diversity and inclusion by prioritizing access for women, underserved communities, and people with disabilities.',
     },
     {
       title: 'Industry Aligned Learning & Strategic Partnerships',
       description:
-        'Connecting learners and curriculum directly with enterprise demands, corporate fellowships, and global tech hiring networks.',
-    },
-    {
-      title: 'Policy Advocacy & Global Competitiveness',
-      description:
-        'Shaping responsible governance frameworks, digital policies, and ethical standards that elevate African innovation globally.',
+        'Our curriculum is continuously updated to reflect evolving technologies and labour market needs, supported by globally recognized certifications that enhance employability. By collaborating with multinational companies, government agencies, and local employers, we align training outcomes with real-world job opportunities.',
     },
     {
       title: 'Applied AI Research & Innovation',
       description:
-        'Through innovation labs and startup support, we develop AI solutions across critical sectors while nurturing indigenous entrepreneurship and globally relevant innovation.',
+        'Through our innovation labs, we drive applied AI research across critical sectors such as agriculture, healthcare, energy, and education. Participants develop AI-powered solutions to Nigeria and Africa’s pressing socio-economic challenges while we nurture entrepreneurship and indigenous innovation.',
+    },
+    {
+      title: 'Policy Advocacy & Global Competitiveness',
+      description:
+        'We actively shape Nigeria’s AI and digital economy policies through thought leadership, conferences, and community engagement. Our work contributes to digital skills strategies and future-of-work frameworks, ensuring Africa’s voice is represented in global AI debates.',
     },
     {
       title: 'Tech Justice, Digital Rights & AI Safety',
       description:
-        'Advancing algorithmic fairness, data sovereignty, and human rights protections to ensure digital technologies empower all communities.',
+        'We promote ethical technology use, AI safety, and governance by advocating for policies that protect privacy, freedom of expression, and democratic participation. Through research, advocacy, and stakeholder engagement, we advance digital rights, transparency, accountability, and inclusion.',
     },
   ]
 
@@ -46,40 +48,49 @@ export const Programs: React.FC = () => {
     {
       title: 'Technical Programs',
       description:
-        'Provide structured, research informed training in Artificial Intelligence, Data Science, and emerging technologies. Through a blend of theoretical depth and hands on application, learners gain the skills required to thrive in a rapidly evolving digital economy while contributing to locally relevant innovation.',
+        'We offer deep, professional-level Data and AI trainings that go far beyond introductory courses. Carefully designed for accessibility and affordability, equipping students, fresh graduates and youth corpers with hands-on skills in AI, machine learning, and data analytics.',
     },
     {
       title: 'Professional Programs',
       description:
-        'Tailored for working professionals, executives, and organizations seeking to build internal AI fluency, navigate digital disruption, and lead technology-driven transformations across diverse industries.',
+        'Inspired by Singapore’s leading AI education frameworks, these programs target mid-level and senior professionals seeking to integrate AI into strategic decision-making, combining technical knowledge with managerial expertise to drive organizational transformation.',
+    },
+    {
+      title: 'Industry Upskilling Programs',
+      description:
+        'Tailored to critical industries such as manufacturing, oil & gas, finance, and the public sector, focusing on bridging skills gaps and fostering innovation through hands-on projects, industry case studies, and expert mentorship.',
     },
     {
       title: 'Policy & Social Impact Programs',
       description:
-        'Focused on Tech Justice, Digital Rights, algorithmic accountability, and inclusive governance to ensure emerging technologies foster equity, protect citizens, and empower all communities.',
+        'Designed for regulators, policymakers, and public institutions, focusing on the ethical, legal, and societal dimensions of AI to leverage AI for governance, improve oversight, and design policies that maximize public benefit.',
     },
   ]
 
   const programTracks: ProgramTrackCard[] = [
     {
       title: 'Graduate\nDevelopment\nPrograms',
+      description:
+        'Deep, professional level AI and Data training designed for students, fresh graduates, and youth corps members. Participants gain hands on experience solving real world problems and building job ready portfolios.',
       image: '/images/scholarship_eligibility_img.jpg',
     },
     {
       title: 'Mid Level & Senior\nManagement\nPrograms',
+      description:
+        'AI strategy and leadership programs for decision makers integrating AI into organizational planning, innovation management, and digital transformation.',
       image: '/images/programs_1.jpg',
     },
     {
       title: 'Industry Upskilling\nPrograms',
+      description:
+        'Sector specific AI training tailored to manufacturing, oil and gas, finance, and the public sector, focused on operational optimization and innovation adoption.',
       image: '/images/programs_2.jpg',
     },
     {
-      title: 'Executive &\nPolicy Leadership\nPrograms',
+      title: 'Government &\nPolicy\nPrograms',
+      description:
+        'Programs for regulators and public institutions addressing the ethical, legal, and societal dimensions of AI, ensuring responsible and impactful governance.',
       image: '/images/scholarship_eligibility_img.jpg',
-    },
-    {
-      title: 'Community &\nGrassroots AI\nPrograms',
-      image: '/images/programs_1.jpg',
     },
   ]
 
@@ -87,19 +98,19 @@ export const Programs: React.FC = () => {
     {
       title: 'AI Research',
       description:
-        'Applied research focused on Africa specific challenges, contributing to global AI knowledge while strengthening local innovation ecosystems.',
+        'Our research drives applied AI innovation with a focus on solving Africa-specific challenges. From large language models to next-generation AI systems, we explore cutting-edge technologies and methodologies that not only address local needs but also contribute to global AI knowledge and innovation.',
       image: '/images/our_program_innovation_impact_programs.png',
     },
     {
       title: 'Kokokah EdTech',
       description:
-        'Interactive digital learning tools, localized curricula, and AI-powered educational platforms designed to democratize high-quality learning across Africa.',
+        'Kokokah is a next-generation, AI-powered EdTech platform from Nigeria, reimagining K–12 education across Sub-Saharan Africa. With offline-first, gamified, and culturally relevant learning, Kokokah breaks barriers of access, geography, and resources to deliver engaging, future-ready education.',
       image: '/images/our_program_innovation_impact_programs.png',
     },
     {
       title: 'Makemation',
       description:
-        'Africa’s flagship AI tech festival and creator ecosystem connecting young innovators, hardware engineers, and builders with venture mentors and global recruiters.',
+        'Africa’s first groundbreaking feature film that highlights how young Africans—particularly girls and women—use AI and emerging technologies to solve some of the continent’s biggest problems, evolving into a powerful social impact and innovation platform.',
       image: '/images/our_program_innovation_impact_programs.png',
     },
   ]
@@ -162,7 +173,7 @@ export const Programs: React.FC = () => {
       <InteractiveAccordion
         title="One Connected Ecosystem"
         subtitle="Our programs connect technical training, professional growth, research and policy to prepare Africa to shape the future of AI."
-        image="/images/our_program_connected_ecosystem.png"
+        image="/images/partner_who_can_partner_img.png"
         imageAlt="One Connected Ecosystem"
         items={ecosystemItems}
         activeBgColor="bg-primary"
@@ -178,7 +189,7 @@ export const Programs: React.FC = () => {
             <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-2 sm:mb-4">
               Program Tracks
             </h2>
-            <p className="font-sans text-sm sm:text-lg lg:text-xl text-muted font-normal leading-relaxed">
+            <p className="font-sans text-sm sm:text-lg lg:text-xl text-neutral-700 font-normal leading-relaxed">
               Targeted programs designed for different career stages and sectors.
             </p>
           </div>
@@ -191,23 +202,30 @@ export const Programs: React.FC = () => {
             {programTracks.map((card, idx) => (
               <div
                 key={idx}
-                className="shrink-0 snap-start w-[260px] sm:w-[340px] lg:w-[450px] h-[340px] sm:h-[480px] lg:h-[530px] rounded-[24px] sm:rounded-[20px] overflow-hidden relative shadow-md group select-none"
+                className="shrink-0 snap-start w-[280px] sm:w-[360px] lg:w-[450px] h-[380px] sm:h-[480px] lg:h-[530px] rounded-[24px] sm:rounded-[28px] overflow-hidden relative shadow-md group select-none"
               >
                 {/* Background Image */}
                 <img
                   src={card.image}
-                  alt={card.title.replace('\n', ' ')}
+                  alt={card.title.replace(/\n/g, ' ')}
                   className="w-full h-full object-cover rounded-[inherit] group-hover:scale-105 transition-transform duration-500"
                 />
 
                 {/* Dark Gradient Overlay */}
-                <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-black/75 via-black/25 to-black/60 pointer-events-none transition-opacity duration-300" />
+                <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-black/75 via-black/30 to-black/70 pointer-events-none transition-opacity duration-300" />
 
                 {/* Card Title on top */}
                 <div className="absolute top-0 left-0 right-0 p-6 sm:p-10 text-center z-10">
                   <h3 className="font-bricolage text-xl sm:text-3xl lg:text-[32px] font-medium text-white leading-snug tracking-tight whitespace-pre-line drop-shadow-sm">
                     {card.title}
                   </h3>
+                </div>
+
+                {/* Floating Bottom Description Card */}
+                <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6 p-4 sm:p-5 bg-white/95 backdrop-blur-md rounded-[18px] sm:rounded-[22px] shadow-lg border border-white/80 z-10">
+                  <p className="font-sans text-xs sm:text-sm text-neutral-700 leading-relaxed font-normal">
+                    {card.description}
+                  </p>
                 </div>
               </div>
             ))}
@@ -248,6 +266,9 @@ export const Programs: React.FC = () => {
         subtitle="We also build platforms that shape culture, education and research."
         items={innovationPlatforms}
       />
+
+      {/* Ready to Shape Africa's Tech Future CTA Card overlapping into Footer */}
+      <CtaCard overlapFooter={true} />
     </div>
   )
 }

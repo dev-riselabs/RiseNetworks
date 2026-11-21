@@ -1,4 +1,5 @@
 import React from 'react'
+import { CtaCard } from '../components/ui/CtaCard'
 
 interface FeatureItem {
   icon: React.ReactNode
@@ -12,7 +13,99 @@ interface TeamMember {
   image: string
 }
 
+interface StrategicPillarItem {
+  title: string
+  description: string
+  accentColor: string
+}
+
+interface HowWeMakeImpactItem {
+  title: string
+  description: string
+  icon: React.ReactNode
+}
+
 export const About: React.FC = () => {
+  const strategicPillars: StrategicPillarItem[] = [
+    {
+      title: 'AI Talent Development',
+      description: 'Equipping young people and professionals with future-ready AI, digital and emerging technology skills.',
+      accentColor: '#EE7747',
+    },
+    {
+      title: 'Research & Policy',
+      description: 'Advancing evidence-based research, AI governance, digital rights and responsible technology policies.',
+      accentColor: '#10B981',
+    },
+    {
+      title: 'Innovation & Digital Transformation',
+      description: 'Supporting institutions and communities through applied AI solutions, advisory services and innovation initiatives.',
+      accentColor: '#29ABE2',
+    },
+    {
+      title: 'Ecosystem Development',
+      description: 'Building partnerships, communities and platforms that expand access to opportunity and strengthen Africa’s digital future.',
+      accentColor: '#A9518B',
+    },
+  ]
+
+  const howWeMakeImpact: HowWeMakeImpactItem[] = [
+    {
+      title: 'Talent Development',
+      description: 'Delivering world-class technical and professional training in AI, Data Science, and emerging technologies.',
+      icon: (
+        <svg className="w-7 h-7 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+        </svg>
+      ),
+    },
+    {
+      title: 'Research & Policy',
+      description: 'Producing interdisciplinary research and actionable policy frameworks that shape ethical AI governance.',
+      icon: (
+        <svg className="w-7 h-7 text-[#10B981]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg>
+      ),
+    },
+    {
+      title: 'Innovation Programmes',
+      description: 'Scaling fellowships, hackathons, innovation labs, and grassroots AI festivals across Africa.',
+      icon: (
+        <svg className="w-7 h-7 text-[#29ABE2]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+      ),
+    },
+    {
+      title: 'AI Advisory Services',
+      description: 'Guiding enterprises, public institutions, and organizations on responsible AI strategy and transformation.',
+      icon: (
+        <svg className="w-7 h-7 text-[#A9518B]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+        </svg>
+      ),
+    },
+    {
+      title: 'Partnerships & Ecosystem Building',
+      description: 'Connecting governments, academia, industry leaders, and global partners to expand opportunity.',
+      icon: (
+        <svg className="w-7 h-7 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+      ),
+    },
+    {
+      title: 'Community Transformation',
+      description: 'Championing digital inclusion, tech justice, and digital rights for youth, women, and underserved communities.',
+      icon: (
+        <svg className="w-7 h-7 text-[#10B981]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      ),
+    },
+  ]
+
   const features: FeatureItem[] = [
     {
       icon: (
@@ -159,6 +252,42 @@ export const About: React.FC = () => {
         </div>
       </section>
 
+      {/* Our Strategic Pillars Section */}
+      <section className="w-full bg-[#FAFAFA] border-y border-neutral-100 py-12 sm:py-18 lg:py-24">
+        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
+            <div className="inline-flex items-center px-5 py-1.5 rounded-full border border-neutral-200 bg-white shadow-2xs text-primary text-xs sm:text-sm font-bold tracking-wider uppercase mb-4">
+              OUR STRATEGIC PILLARS
+            </div>
+            <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-5xl font-bold text-[#141416] tracking-tight leading-tight">
+              Building Africa’s AI Future Through Four Areas of Impact
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+            {strategicPillars.map((pillar, idx) => (
+              <div
+                key={idx}
+                className="bg-white rounded-[24px] sm:rounded-[28px] p-6 sm:p-8 border border-neutral-200/80 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+              >
+                <div>
+                  <div
+                    className="w-10 h-1.5 rounded-full mb-5"
+                    style={{ backgroundColor: pillar.accentColor }}
+                  />
+                  <h3 className="font-bricolage text-lg sm:text-xl font-semibold text-[#141416] tracking-tight mb-2.5 leading-snug">
+                    {pillar.title}
+                  </h3>
+                  <p className="font-sans text-xs sm:text-sm text-neutral-700 leading-relaxed">
+                    {pillar.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* We are here for Africa Section */}
       <section
         className="w-full bg-cover bg-center bg-no-repeat py-12 sm:py-20 lg:py-28 relative overflow-hidden"
@@ -232,6 +361,44 @@ export const About: React.FC = () => {
           ))}
         </div>
       </section>
+
+      {/* How We Make Impact Section */}
+      <section className="w-full bg-[#FAFAFA] border-t border-neutral-100 py-12 sm:py-20 lg:py-24">
+        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
+            <div className="inline-flex items-center px-5 py-1.5 rounded-full border border-neutral-200 bg-white shadow-2xs text-primary text-xs sm:text-sm font-bold tracking-wider uppercase mb-4">
+              HOW WE MAKE IMPACT
+            </div>
+            <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-5xl font-bold text-[#141416] tracking-tight leading-tight">
+              How We Make Impact
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8">
+            {howWeMakeImpact.map((item, idx) => (
+              <div
+                key={idx}
+                className="bg-white rounded-[24px] sm:rounded-[28px] p-6 sm:p-8 border border-neutral-200/80 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+              >
+                <div className="w-12 h-12 rounded-2xl bg-neutral-100 flex items-center justify-center mb-5">
+                  {item.icon}
+                </div>
+                <div>
+                  <h3 className="font-bricolage text-lg sm:text-xl font-semibold text-[#141416] tracking-tight mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="font-sans text-xs sm:text-sm text-neutral-700 leading-relaxed">
+                    {item.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Ready to Shape Africa's Tech Future CTA Card overlapping into Footer */}
+      <CtaCard overlapFooter={true} />
     </div>
   )
 }
