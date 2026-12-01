@@ -109,7 +109,7 @@ export const Projects: React.FC = () => {
           }}
         />
 
-        <div className="relative z-10 max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="relative z-10 max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
             {/* Title & Subtitle */}
             <div>
@@ -178,7 +178,7 @@ export const Projects: React.FC = () => {
 
       {/* 2. Projects 2-Column Grid */}
       <section className="relative z-10 w-full pb-20 sm:pb-28 bg-white">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {filteredProjects.length === 0 ? (
             <div className="text-center py-20 bg-neutral-50 rounded-3xl border border-dashed border-neutral-300">
               <p className="text-sm sm:text-base text-neutral-500">No projects found in this category.</p>

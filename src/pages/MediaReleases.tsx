@@ -467,7 +467,7 @@ export const MediaReleases: React.FC = () => {
 
       {/* 2. Media Releases Content Section (Matches User's Design Reference Screenshot) */}
       <section id="releases-list-section" className="w-full pt-8 sm:pt-12 pb-20 sm:pb-28">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           
           {/* Top Filter Controls: Search Input on Left, 2 Dropdowns on Right */}
           <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-8 sm:mb-10">

@@ -157,7 +157,7 @@ export const Faq: React.FC = () => {
 
       {/* FAQ Sections List */}
       <section className="w-full py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col space-y-12 sm:space-y-20 lg:space-y-32">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col space-y-12 sm:space-y-20 lg:space-y-32">
           {faqSections.map((section) => (
             <div
               key={section.id}

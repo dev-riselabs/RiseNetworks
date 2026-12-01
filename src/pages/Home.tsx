@@ -18,33 +18,33 @@ export const Home: React.FC = () => {
 
   const impactAreas = [
     {
-      title: 'Building AI Talent & Engineers',
+      title: '1. Building AI Talent & Engineers',
       description:
-        "Develop a new generation of African AI engineers skilled in LLMs, Machine Learning, and Agentic AI to create solutions for Africa's unique challenges and global innovation.",
+        'Develop a new generation of African AI engineers skilled in LLMs, Machine Learning, and Agentic AI to create solutions for Africa’s unique challenges and global innovation.',
       image: '/images/hero_where_we_create_impact.png',
     },
     {
-      title: 'Policy & Regulatory Capacity Building',
+      title: '2. Policy & Regulatory Capacity Building',
       description:
-        'Equipping policymakers, regulators, and civic leaders with strategic frameworks to govern emerging technologies and craft forward-looking digital policies.',
+        'The Fellowship will feed into the #AfricaNextForum@UNGA, where Fellows’ solutions and policy recommendations will be showcased to Heads of State, UN agencies, investors, and global partners. This pipeline-to-platform model ensures continuity, visibility, and sustained impact. Alumni will form a growing AfricaNext AI Network to scale projects, influence policy, and mentor future cohorts.',
       image: '/images/hero_where_we_create_impact.png',
     },
     {
-      title: 'Research, Advocacy & Storytelling',
+      title: '3. Research & Evidence-Based Advocacy & Storytelling',
       description:
-        "Publishing authoritative evidence-based research and narratives that shape Africa's tech landscape and elevate local innovation on the global stage.",
+        'The AfricaNext AI Fellowship will be Africa’s most prestigious and results-driven AI leadership program, empowering a new generation to build homegrown AI solutions, deepen local language integration into global LLMs, strengthen computing power, and position Africa as a leader in global AI innovation and governance.',
       image: '/images/hero_where_we_create_impact.png',
     },
     {
-      title: 'AI for Organizational Transformation',
+      title: '4. AI for Organizational Transformation',
       description:
-        'Helping institutions, enterprises, and public sector organizations implement practical AI solutions to enhance productivity and public value.',
+        'We equip professionals, executives, and organizations with the knowledge to apply AI for business growth, operational efficiency, and digital transformation. By bridging the gap between AI theory and practical application, we help organizations innovate, remain competitive, and thrive in the global digital economy.',
       image: '/images/hero_where_we_create_impact.png',
     },
     {
-      title: 'Tech Justice & Digital Rights',
+      title: '5. Tech Justice & Digital Rights',
       description:
-        'Advancing ethical AI, algorithmic fairness, and data privacy rights to ensure digital inclusion and safeguard vulnerable communities.',
+        'The AfricaNext AI Fellowship will be Africa’s most prestigious and results-driven AI leadership program, empowering a new generation to build homegrown AI solutions, deepen local language integration into global LLMs, strengthen computing power, and position Africa as a leader in global AI innovation and governance.',
       image: '/images/hero_where_we_create_impact.png',
     },
   ]
@@ -105,7 +105,7 @@ export const Home: React.FC = () => {
         style={{ backgroundImage: `url('/images/home_hero_bg.png')` }}
       >
         {/* Main Content Container */}
-        <div className="relative max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 pt-36 sm:pt-44 lg:pt-48 pb-12 sm:pb-20 lg:pb-28 w-full">
+        <div className="relative max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 pt-36 sm:pt-44 lg:pt-48 pb-12 sm:pb-20 lg:pb-28 w-full">
           
           {/* Top Section: Badge, Headline & Subtitle */}
           <div className="max-w-5xl flex flex-col items-start z-10 mb-6 sm:mb-10">
@@ -179,7 +179,7 @@ export const Home: React.FC = () => {
 
       {/* Partners Section */}
       <section className="w-full bg-white py-12 sm:py-16 lg:py-20">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Headline */}
           <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-[1.15] max-w-3xl mb-6 sm:mb-10 lg:mb-12">
             Our partners and students <br />
@@ -208,7 +208,7 @@ export const Home: React.FC = () => {
 
       {/* About Rise Networks Section */}
       <section className="w-full bg-white pt-4 sm:pt-6 pb-12 sm:pb-16 lg:pb-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Badge */}
           <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-badge-light-bg border border-badge-light-border text-dark text-sm font-medium mb-4 sm:mb-6">
             <span>About Rise Networks</span>
@@ -241,7 +241,7 @@ export const Home: React.FC = () => {
 
       {/* Where We Create Impact Section */}
       <section className="relative w-full bg-white py-10 sm:py-16 lg:py-24 overflow-visible">
-        <div className="relative max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="relative max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           
           {/* SVG Background Grid lines: Extends from the top beside heading all the way down */}
           <div className="pointer-events-none absolute right-6 sm:right-8 lg:right-12 top-0 bottom-0 w-1/2 lg:w-5/12 h-full z-0 overflow-hidden hidden sm:block">
@@ -267,10 +267,10 @@ export const Home: React.FC = () => {
           {/* Section Header */}
           <div className="relative z-10 mb-10 sm:mb-16 lg:mb-20">
             <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-3 sm:mb-4">
-              Where We Create Impact
+              Our Strategic Pillars
             </h2>
             <p className="text-sm sm:text-lg text-neutral-700 font-normal leading-relaxed max-w-2xl">
-              From training future leaders to influencing policy and powering growth across organizations.
+              Five interconnected areas through which we advance AI for Development across Africa.
             </p>
           </div>
 
@@ -295,7 +295,7 @@ export const Home: React.FC = () => {
                       /* Active Row Layout with Description on left and Protruding Image on the Right */
                       <div className="relative py-6 sm:py-10 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[190px] overflow-visible">
                         {/* Text description on the left — constrained so floating image never overlaps text */}
-                        <div className="w-full md:max-w-[calc(100%-300px)] lg:max-w-[calc(100%-430px)] pr-0 md:pr-6">
+                        <div className="w-full md:max-w-[calc(100%-260px)] lg:max-w-[calc(100%-340px)] xl:max-w-[calc(100%-430px)] pr-0 md:pr-6">
                           <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2.5 sm:mb-3">
                             {item.title}
                           </h3>
@@ -305,8 +305,8 @@ export const Home: React.FC = () => {
                         </div>
 
                         {/* Floating Image on the Right protruding above and below the background strip */}
-                        <div className="hidden md:block absolute right-6 sm:right-10 lg:right-16 top-1/2 -translate-y-1/2 z-30 shrink-0 pointer-events-none">
-                          <div className="relative w-[260px] sm:w-[300px] lg:w-[360px] h-[260px] sm:h-[300px] lg:h-[360px] rounded-[24px] lg:rounded-[28px] overflow-hidden shadow-2xl">
+                        <div className="hidden md:block absolute right-4 sm:right-8 lg:right-12 xl:right-16 top-1/2 -translate-y-1/2 z-30 shrink-0 pointer-events-none">
+                          <div className="relative md:w-[230px] md:h-[230px] lg:w-[290px] lg:h-[290px] xl:w-[360px] xl:h-[360px] rounded-[24px] lg:rounded-[28px] overflow-hidden shadow-2xl">
                             <img
                               src={item.image}
                               alt={item.title}
@@ -329,9 +329,9 @@ export const Home: React.FC = () => {
                         </div>
                       </div>
                     ) : (
-                      /* Inactive Collapsed Row */
+                      /* Inactive Collapsed Row — constrained so protruding image from active neighbor never covers title */
                       <div className="py-5 sm:py-8 px-4 sm:px-10 flex items-center justify-between">
-                        <h3 className="font-bricolage text-lg sm:text-3xl lg:text-[32px] font-medium text-dark tracking-tight">
+                        <h3 className="w-full md:max-w-[calc(100%-260px)] lg:max-w-[calc(100%-340px)] xl:max-w-[calc(100%-430px)] font-bricolage text-lg sm:text-2xl lg:text-[28px] xl:text-[32px] font-medium text-dark tracking-tight">
                           {item.title}
                         </h3>
                       </div>
@@ -347,7 +347,7 @@ export const Home: React.FC = () => {
 
       {/* Stats Banner Section */}
       <section className="w-full bg-white pt-6 sm:pt-10 pb-12 sm:pb-20 lg:pb-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           <div className="w-full bg-primary rounded-[24px] sm:rounded-[40px] px-6 sm:px-12 lg:px-16 py-8 sm:py-14 lg:py-20 shadow-sm">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10 lg:gap-8 items-center text-center">
               {stats.map((stat, idx) => (
@@ -367,7 +367,7 @@ export const Home: React.FC = () => {
 
       {/* Testimonials Section */}
       <section className="w-full bg-white pb-10 sm:pb-14 lg:pb-16">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
             
             {/* Left Column: Badge, Title & Description */}

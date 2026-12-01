@@ -294,7 +294,7 @@ export const AiForIndustriesTownhall: React.FC = () => {
       {/* 2. WHY THIS SERIES MATTERS SECTION */}
       {/* ========================================================================= */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 overflow-hidden">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 lg:mb-14">
             <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-5xl font-semibold text-dark tracking-tight leading-tight mb-2 sm:mb-3">
@@ -368,7 +368,7 @@ export const AiForIndustriesTownhall: React.FC = () => {
       {/* 3. DESIGNED FOR DEPTH, DIALOGUE, AND OUTCOMES (BENTO GRID) */}
       {/* ========================================================================= */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 border-t border-neutral-100">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-14 lg:mb-20">
             <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-6xl font-semibold text-dark tracking-tight leading-[1.15]">
@@ -436,7 +436,7 @@ export const AiForIndustriesTownhall: React.FC = () => {
       {/* 4. FOCUS AREAS SECTION */}
       {/* ========================================================================= */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 overflow-hidden">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-14">
             <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-5xl font-semibold text-dark tracking-tight leading-tight mb-2 sm:mb-4">
@@ -514,7 +514,7 @@ export const AiForIndustriesTownhall: React.FC = () => {
         className="w-full bg-cover bg-center bg-no-repeat py-12 sm:py-20 lg:py-32 relative overflow-hidden"
         style={{ backgroundImage: `url('/images/townhall_who.png')` }}
       >
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-14 lg:mb-20">
             <h2 className="font-bricolage text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-dark leading-[1.15]">
@@ -554,7 +554,7 @@ export const AiForIndustriesTownhall: React.FC = () => {
       {/* 6. UPCOMING TOWN HALL SERIES (BANNER & OVERVIEW) */}
       {/* ========================================================================= */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center text-center">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center text-center">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 lg:mb-14">
             <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-5xl font-semibold text-dark tracking-tight leading-tight">
@@ -600,7 +600,7 @@ export const AiForIndustriesTownhall: React.FC = () => {
       {/* 8. CO-HOST. PARTNER. CONTRIBUTE SECTION */}
       {/* ========================================================================= */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 text-center">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center">
           <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-6xl font-semibold text-dark tracking-tight mb-2 sm:mb-4">
             Co-Host. Partner. Contribute.
           </h2>

@@ -117,7 +117,7 @@ export const ProjectDetail: React.FC = () => {
   return (
     <div className="w-full bg-white min-h-screen">
       {/* Main Details Container */}
-      <article className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full pt-28 sm:pt-36 pb-16 sm:pb-24">
+      <article className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full pt-28 sm:pt-36 pb-16 sm:pb-24">
         {/* 1. Back Button */}
         <div className="mb-6 sm:mb-8">
           <Link

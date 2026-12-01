@@ -152,7 +152,7 @@ export const StrategicVision: React.FC = () => {
 
       {/* Our Vision for the Next 2–5 Years Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 overflow-hidden">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-12 lg:mb-16">
             <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-6xl font-medium text-dark tracking-tight leading-tight mb-2 sm:mb-4">
@@ -164,12 +164,12 @@ export const StrategicVision: React.FC = () => {
           {/* Horizontal Carousel */}
           <div
             ref={sliderRef}
-            className="flex items-center gap-4 sm:gap-8 overflow-x-auto scroll-smooth snap-x snap-mandatory py-2 sm:py-4 no-scrollbar [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="flex items-center gap-4 sm:gap-6 lg:gap-8 overflow-x-auto scroll-smooth snap-x snap-mandatory py-2 sm:py-4 no-scrollbar [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {visionCards.map((item) => (
               <div
                 key={item.id}
-                className="shrink-0 snap-start w-[270px] sm:w-[380px] lg:w-[440px] h-[360px] sm:h-[480px] lg:h-[520px] rounded-[24px] sm:rounded-[36px] overflow-hidden relative shadow-md group select-none"
+                className="shrink-0 snap-start w-[270px] sm:w-[320px] lg:w-[320px] xl:w-[400px] h-[360px] sm:h-[440px] lg:h-[460px] xl:h-[500px] rounded-[24px] sm:rounded-[36px] overflow-hidden relative shadow-md group select-none"
               >
                 {/* Background Image */}
                 <img

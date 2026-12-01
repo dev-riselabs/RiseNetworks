@@ -106,7 +106,7 @@ export const Photos: React.FC = () => {
 
       {/* 2. Gallery Section: Matches User's Design Screenshot */}
       <section id="gallery-section" className="w-full pt-8 sm:pt-12 pb-20 sm:pb-28">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           
           {/* Top Controls Row: Search Input on Left, 3 Dropdowns on Right */}
           <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-8 sm:mb-10">

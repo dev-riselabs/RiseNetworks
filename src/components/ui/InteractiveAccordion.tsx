@@ -59,7 +59,7 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
 
   return (
     <section className={`w-full bg-white py-10 sm:py-16 lg:py-24 ${className}`}>
-      <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+      <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">
         {/* Section Header */}
         <div className="text-center max-w-4xl mx-auto mb-8 sm:mb-14 lg:mb-20">
           {badge && (
@@ -89,7 +89,7 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
               isImageLeft ? 'order-1' : 'order-1 lg:order-2'
             }`}
           >
-            <div className={`w-full h-[260px] sm:h-[420px] lg:h-[580px] rounded-[24px] sm:rounded-[36px] overflow-hidden shadow-sm ${imageClassName}`}>
+            <div className={`w-full h-[260px] sm:h-[380px] lg:h-[460px] xl:h-[540px] rounded-[24px] sm:rounded-[36px] overflow-hidden shadow-sm ${imageClassName}`}>
               <img
                 src={image}
                 alt={imageAlt}

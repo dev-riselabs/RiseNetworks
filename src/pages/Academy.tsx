@@ -162,7 +162,7 @@ export const Academy: React.FC = () => {
         className="relative w-full flex flex-col justify-between overflow-hidden bg-cover bg-top bg-no-repeat pt-32 sm:pt-40 lg:pt-48 min-h-[520px] sm:min-h-[640px] lg:min-h-screen pb-0"
         style={{ backgroundImage: `url('/images/page_hero_bg.png')` }}
       >
-        <div className="relative max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center text-center">
+        <div className="relative max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center text-center">
           {/* Main Title */}
           <h1 className="font-bricolage text-3xl sm:text-5xl md:text-6xl lg:text-[76px] font-medium tracking-tight text-dark leading-[1.12] text-center max-w-4xl mx-auto">
             Rise Networks <br />
@@ -220,7 +220,7 @@ export const Academy: React.FC = () => {
 
       {/* Eligibility Slider Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 border-b border-neutral-100 overflow-hidden">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12 lg:mb-16">
             <h2 className="font-bricolage text-3xl sm:text-4xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-3">
@@ -293,7 +293,7 @@ export const Academy: React.FC = () => {
 
       {/* FAQs Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 border-b border-neutral-100">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Upper Part: Title Left, Accordion Right */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 pb-16 sm:pb-20 border-b border-neutral-200/80">
             {/* Left Column: FAQs in orange */}

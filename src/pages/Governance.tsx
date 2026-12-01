@@ -284,7 +284,7 @@ export const Governance: React.FC = () => {
 
       {/* 2. Why Governance Matters Section */}
       <section className="w-full bg-white py-16 sm:py-24 lg:py-28">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Header: Pill Badge & Heading */}
           <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-16">
             <div className="inline-flex items-center px-6 py-2 rounded-full border border-neutral-200 bg-white shadow-2xs text-[#EE7747] text-xs sm:text-sm font-bold tracking-wider uppercase mb-5">
@@ -361,7 +361,7 @@ export const Governance: React.FC = () => {
 
       {/* 6. Our Governance Initiatives Section (Horizontal Carousel) */}
       <section className="w-full bg-white py-12 sm:py-20 lg:py-28 overflow-hidden">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-14">
             <div className="inline-flex items-center px-6 py-2 rounded-full border border-neutral-200 bg-white shadow-2xs text-[#EE7747] text-xs sm:text-sm font-bold tracking-wider uppercase mb-5">
@@ -437,7 +437,7 @@ export const Governance: React.FC = () => {
 
       {/* 7. Who We Work With Section */}
       <section className="w-full bg-white py-12 sm:py-20 lg:py-28 border-t border-neutral-100">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
             <div className="inline-flex items-center px-6 py-2 rounded-full border border-neutral-200 bg-white shadow-2xs text-[#EE7747] text-xs sm:text-sm font-bold tracking-wider uppercase mb-5">
@@ -510,7 +510,7 @@ export const Governance: React.FC = () => {
 
       {/* 9. Partnership Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center text-center">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center text-center">
           <div className="w-full max-w-4xl mx-auto flex items-center justify-center">
             <Link
               to="/partners"

@@ -108,7 +108,7 @@ export const PhotoDetail: React.FC = () => {
     <div className="w-full bg-white min-h-screen">
       {/* 1. Header & Album Intro Section */}
       <section className="relative z-10 w-full pt-32 sm:pt-40 pb-8 sm:pb-12 bg-white border-b border-neutral-100">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           {/* Back Navigation Button */}
           <div className="mb-6">
             <Link
@@ -200,7 +200,7 @@ export const PhotoDetail: React.FC = () => {
 
       {/* 2. Photo Gallery 3-Column Grid (Matches Wireframe Screenshot) */}
       <section className="w-full pt-10 sm:pt-14 pb-20 sm:pb-28">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           {/* 3-Column Grid with Tall Portrait Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {visiblePhotos.map((photo, index) => (

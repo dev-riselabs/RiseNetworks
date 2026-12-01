@@ -232,7 +232,7 @@ export const Videos: React.FC = () => {
 
       {/* 2. Main Videos Content Section */}
       <section id="videos-grid-section" className="pt-6 sm:pt-10 pb-12 sm:pb-16">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           
           {/* Controls Bar: Search on Left, 2 Dropdowns on Right (Matches Screenshot) */}
           <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-10">

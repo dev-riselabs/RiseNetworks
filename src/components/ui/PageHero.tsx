@@ -32,7 +32,7 @@ export const PageHero: React.FC<PageHeroProps> = ({
       } ${className}`}
       style={{ backgroundImage: `url('${bgImage}')` }}
     >
-      <div className="relative max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center text-center w-full">
+      <div className="relative max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center text-center w-full">
         {/* Main Title */}
         <h1 className="font-bricolage text-3xl sm:text-5xl md:text-6xl lg:text-[76px] font-medium tracking-tight text-dark leading-[1.12] text-center max-w-4xl mx-auto">
           {title}

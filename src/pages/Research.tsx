@@ -21,7 +21,7 @@ export const Research: React.FC = () => {
 
       {/* 2. Interdisciplinary Research Philosophy Statement (Right-Aligned) */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-20">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full flex justify-end">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full flex justify-end">
           <div className="max-w-4xl">
             <p className="font-sans text-lg sm:text-2xl md:text-3xl lg:text-[32px] text-dark font-normal leading-[1.42] tracking-tight">
               Rise Networks conducts interdisciplinary research at the intersection of Artificial Intelligence, society, and ethics, using cross-border collaboration and Open-Source Intelligence (OSINT) methods. We examine critical issues such as AI’s environmental impact, psychological effects, and corporate responsibility. Beyond publishing, we drive engagement to advance responsible, human-centered AI globally.
@@ -32,7 +32,7 @@ export const Research: React.FC = () => {
 
       {/* 3. AI, Ethics & Governance (Townhall-style Bento Grid) */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12 lg:mb-16">
             <h2 className="font-bricolage text-3xl sm:text-4xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight">
@@ -96,7 +96,7 @@ export const Research: React.FC = () => {
 
       {/* 4. AI, Economy And Labour Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Header Row: Left Title & Right Description */}
           <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-4 sm:gap-8 lg:gap-16 mb-6 sm:mb-12 lg:mb-16">
             <div className="lg:w-5/12">
@@ -139,7 +139,7 @@ export const Research: React.FC = () => {
 
       {/* 5. AI, Environment And Infrastructure Bento Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Header Row: Left Title & Right Description */}
           <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6 sm:gap-8 lg:gap-16 mb-8 sm:mb-12 lg:mb-16">
             <div className="lg:w-5/12">
@@ -206,7 +206,7 @@ export const Research: React.FC = () => {
 
       {/* 6. AI, Culture And Knowledge Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Header Row: Left Title & Right Description */}
           <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-4 sm:gap-8 lg:gap-16 mb-6 sm:mb-12 lg:mb-16">
             <div className="lg:w-5/12">
@@ -249,7 +249,7 @@ export const Research: React.FC = () => {
 
       {/* 7. AI, Security & Open-Source Intelligence Section */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Header Row: Left Title & Right Description */}
           <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-4 sm:gap-8 lg:gap-16">
             <div className="lg:w-5/12">
@@ -270,7 +270,7 @@ export const Research: React.FC = () => {
 
       {/* 8. AI, Health, And Human Development */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-12 lg:mb-16">
             <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight">
@@ -334,7 +334,7 @@ export const Research: React.FC = () => {
 
       {/* 9. Knowledge into Action & Outreach Statement (Right-Aligned) */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-20 pb-16 sm:pb-24 lg:pb-36">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full flex justify-end">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full flex justify-end">
           <div className="max-w-4xl">
             <p className="font-sans text-lg sm:text-2xl md:text-3xl lg:text-[32px] text-dark font-normal leading-[1.42] tracking-tight">
               Beyond publishing research, Rise Networks translates knowledge into action through targeted outreach and engagement that amplifies public awareness and informs evidence based policymaking, while equipping Nigerian youth and professionals with globally competitive AI, Machine Learning and Data Science skills, championing inclusion for women and underserved communities, and expanding equitable access to Nigeria’s digital economy.

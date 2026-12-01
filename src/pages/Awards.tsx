@@ -38,7 +38,7 @@ export const Awards: React.FC = () => {
 
       {/* 2. Our Award Section */}
       <section className="w-full bg-white pt-14 sm:pt-20 lg:pt-28 pb-16 sm:pb-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Heading with orange underline */}
           <div className="mb-8 sm:mb-10">
             <h2 className="font-sans text-xl sm:text-2xl font-bold text-[#141416]">

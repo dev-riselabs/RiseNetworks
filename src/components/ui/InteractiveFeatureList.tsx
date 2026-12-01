@@ -27,7 +27,7 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
 
   return (
     <section className={`relative w-full bg-white pb-12 sm:pb-24 lg:pb-36 overflow-visible ${className}`}>
-      <div className="relative max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+      <div className="relative max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">
         {/* SVG Background Grid lines */}
         <div className="pointer-events-none absolute right-6 sm:right-8 lg:right-12 top-0 bottom-0 w-1/2 lg:w-5/12 h-full z-0 overflow-hidden hidden sm:block">
           <svg
@@ -78,7 +78,7 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                     /* Active Row Layout with Description/Bullets on left and Protruding Image on the Right */
                     <div className="relative py-5 sm:py-9 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[180px] overflow-visible">
                       {/* Text content on the left — constrained so floating image never overlaps text */}
-                      <div className="w-full md:max-w-[calc(100%-300px)] lg:max-w-[calc(100%-430px)] pr-0 md:pr-6">
+                      <div className="w-full md:max-w-[calc(100%-260px)] lg:max-w-[calc(100%-340px)] xl:max-w-[calc(100%-430px)] pr-0 md:pr-6">
                         <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2 sm:mb-3">
                           {item.title}
                         </h3>
@@ -111,8 +111,8 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                       </div>
 
                       {/* Floating Image on the Right */}
-                      <div className="hidden md:block absolute right-6 sm:right-10 lg:right-16 top-1/2 -translate-y-1/2 z-30 shrink-0 pointer-events-none">
-                        <div className="relative w-[260px] sm:w-[300px] lg:w-[360px] h-[260px] sm:h-[300px] lg:h-[360px] rounded-[24px] lg:rounded-[28px] overflow-hidden shadow-2xl">
+                      <div className="hidden md:block absolute right-4 sm:right-8 lg:right-12 xl:right-16 top-1/2 -translate-y-1/2 z-30 shrink-0 pointer-events-none">
+                        <div className="relative md:w-[230px] md:h-[230px] lg:w-[290px] lg:h-[290px] xl:w-[360px] xl:h-[360px] rounded-[24px] lg:rounded-[28px] overflow-hidden shadow-2xl">
                           <img
                             src={item.image}
                             alt={item.title}
@@ -135,9 +135,9 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                       </div>
                     </div>
                   ) : (
-                    /* Inactive Collapsed Row */
+                    /* Inactive Collapsed Row — also constrained so protruding image from active neighbor never covers title */
                     <div className="py-4 sm:py-8 px-4 sm:px-10 flex items-center justify-between">
-                      <h3 className="font-bricolage text-lg sm:text-3xl lg:text-[32px] font-medium text-dark tracking-tight">
+                      <h3 className="w-full md:max-w-[calc(100%-260px)] lg:max-w-[calc(100%-340px)] xl:max-w-[calc(100%-430px)] font-bricolage text-lg sm:text-2xl lg:text-[28px] xl:text-[32px] font-medium text-dark tracking-tight">
                         {item.title}
                       </h3>
                     </div>

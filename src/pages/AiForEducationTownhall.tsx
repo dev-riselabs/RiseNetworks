@@ -183,7 +183,7 @@ export const AiForEducationTownhall: React.FC = () => {
         className="relative w-full min-h-0 sm:min-h-[500px] lg:min-h-[720px] flex flex-col items-center justify-center pt-36 sm:pt-44 md:pt-48 pb-12 sm:pb-16 lg:pb-20 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url('/images/townhall_hero_bg.png')` }}
       >
-        <div className="relative z-10 max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center text-center">
+        <div className="relative z-10 max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center text-center">
           {/* Main Headline */}
           <h1 className="font-bricolage text-3xl sm:text-5xl md:text-7xl lg:text-[76px] font-semibold tracking-tight text-dark leading-[1.12] text-center max-w-4xl mx-auto">
             AI for Education in <br />
@@ -216,7 +216,7 @@ export const AiForEducationTownhall: React.FC = () => {
       {/* ========================================================================= */}
       {/* 2. GREEN STATS SECTION */}
       {/* ========================================================================= */}
-      <section className="relative z-10 w-full max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 pt-8 sm:pt-14 lg:pt-20 pb-10 sm:pb-16 lg:pb-20">
+      <section className="relative z-10 w-full max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 pt-8 sm:pt-14 lg:pt-20 pb-10 sm:pb-16 lg:pb-20">
         <div className="w-full bg-brand-green rounded-[24px] sm:rounded-[36px] py-8 sm:py-14 lg:py-16 px-5 sm:px-12 shadow-lg">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-10 text-center text-white">
             {/* Stat 1 */}
@@ -255,7 +255,7 @@ export const AiForEducationTownhall: React.FC = () => {
       {/* ========================================================================= */}
       {/* 3. SHAPING THE FUTURE OF LEARNING SECTION */}
       {/* ========================================================================= */}
-      <section className="w-full max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 pb-10 sm:pb-16 lg:pb-24">
+      <section className="w-full max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 pb-10 sm:pb-16 lg:pb-24">
         <div className="max-w-4xl">
           <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-dark mb-3 sm:mb-6">
             Shaping the Future of Learning
@@ -270,7 +270,7 @@ export const AiForEducationTownhall: React.FC = () => {
       {/* 4. REAL-WORLD RESULTS YOU'LL GAIN (CAROUSEL / SLIDER) */}
       {/* ========================================================================= */}
       <section className="w-full bg-white pb-12 sm:pb-20 lg:pb-28 overflow-hidden">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 lg:mb-14">
             <h2 className="font-bricolage text-2xl sm:text-4xl lg:text-5xl font-semibold text-dark tracking-tight leading-tight mb-2 sm:mb-3">
@@ -353,7 +353,7 @@ export const AiForEducationTownhall: React.FC = () => {
         className="w-full bg-cover bg-center bg-no-repeat py-12 sm:py-20 lg:py-32 relative overflow-hidden"
         style={{ backgroundImage: `url('/images/townhall_who.png')` }}
       >
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-14 lg:mb-20">
             <h2 className="font-bricolage text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-dark leading-[1.15]">
@@ -393,7 +393,7 @@ export const AiForEducationTownhall: React.FC = () => {
       {/* 6. AI FOR EDUCATION BANNER & OVERVIEW */}
       {/* ========================================================================= */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center text-center">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center text-center">
           {/* Centered Banner Image */}
           <div className="w-full max-w-4xl mx-auto flex items-center justify-center">
             <img
@@ -432,7 +432,7 @@ export const AiForEducationTownhall: React.FC = () => {
       {/* 8. BE THE CHANGE SECTION */}
       {/* ========================================================================= */}
       <section className="w-full bg-white py-10 sm:py-16 lg:py-24 text-center">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center">
           <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-6xl font-semibold text-dark tracking-tight mb-2 sm:mb-4">
             Be The Change.
           </h2>

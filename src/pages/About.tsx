@@ -184,7 +184,7 @@ export const About: React.FC = () => {
   return (
     <div className="w-full bg-white">
       {/* Hero Section */}
-      <section className="pt-36 sm:pt-44 lg:pt-48 pb-8 sm:pb-12 lg:pb-16 max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center">
+      <section className="pt-36 sm:pt-44 lg:pt-48 pb-8 sm:pb-12 lg:pb-16 max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center">
         {/* Main Title */}
         <h1 className="font-bricolage text-3xl sm:text-5xl md:text-7xl font-bold tracking-tight text-neutral-900 leading-[1.12] text-center max-w-4xl mx-auto">
           Building Africa’s
@@ -208,7 +208,7 @@ export const About: React.FC = () => {
       </section>
 
       {/* Mission, Vision & Commitment Section */}
-      <section className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 py-8 sm:py-12 lg:py-16">
+      <section className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 py-8 sm:py-12 lg:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-12 items-start">
           {/* Left Column: Big Reality Statement */}
           <div className="lg:col-span-6">
@@ -252,9 +252,9 @@ export const About: React.FC = () => {
         </div>
       </section>
 
-      {/* Our Strategic Pillars Section */}
+      {/* Our Strategic Pillars Section — 2-column layout matching live site */}
       <section className="w-full bg-[#FAFAFA] border-y border-neutral-100 py-12 sm:py-18 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
             <div className="inline-flex items-center px-5 py-1.5 rounded-full border border-neutral-200 bg-white shadow-2xs text-primary text-xs sm:text-sm font-bold tracking-wider uppercase mb-4">
               OUR STRATEGIC PILLARS
@@ -264,26 +264,45 @@ export const About: React.FC = () => {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
-            {strategicPillars.map((pillar, idx) => (
-              <div
-                key={idx}
-                className="bg-white rounded-[24px] sm:rounded-[28px] p-6 sm:p-8 border border-neutral-200/80 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
-              >
-                <div>
-                  <div
-                    className="w-10 h-1.5 rounded-full mb-5"
-                    style={{ backgroundColor: pillar.accentColor }}
-                  />
-                  <h3 className="font-bricolage text-lg sm:text-xl font-semibold text-[#141416] tracking-tight mb-2.5 leading-snug">
-                    {pillar.title}
-                  </h3>
-                  <p className="font-sans text-xs sm:text-sm text-neutral-700 leading-relaxed">
-                    {pillar.description}
-                  </p>
-                </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            {/* Left Column: Image */}
+            <div className="lg:col-span-5">
+              <div className="w-full h-[280px] sm:h-[380px] lg:h-[440px] rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-sm border border-neutral-100">
+                <img
+                  src="/images/partner_who_can_partner_img.png"
+                  alt="Building Africa's AI Future Through Four Areas of Impact"
+                  className="w-full h-full object-cover"
+                />
               </div>
-            ))}
+            </div>
+
+            {/* Right Column: 4 Stacked Pillars with Left Accent Icon */}
+            <div className="lg:col-span-7 flex flex-col gap-4 sm:gap-5">
+              {strategicPillars.map((pillar, idx) => (
+                <div
+                  key={idx}
+                  className="bg-white rounded-[20px] sm:rounded-[24px] p-5 sm:p-6 border border-neutral-200/80 shadow-xs hover:shadow-md transition-all duration-300 flex items-start gap-4 sm:gap-5"
+                >
+                  <div
+                    className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 mt-0.5"
+                    style={{ backgroundColor: `${pillar.accentColor}15`, color: pillar.accentColor }}
+                  >
+                    <span
+                      className="w-3 h-3 rounded-full"
+                      style={{ backgroundColor: pillar.accentColor }}
+                    />
+                  </div>
+                  <div>
+                    <h3 className="font-bricolage text-lg sm:text-xl font-semibold text-[#141416] tracking-tight mb-1 leading-snug">
+                      {pillar.title}
+                    </h3>
+                    <p className="font-sans text-xs sm:text-sm text-neutral-700 leading-relaxed">
+                      {pillar.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -293,7 +312,7 @@ export const About: React.FC = () => {
         className="w-full bg-cover bg-center bg-no-repeat py-12 sm:py-20 lg:py-28 relative overflow-hidden"
         style={{ backgroundImage: `url('/images/about_we_are_here_bg.png')` }}
       >
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="font-bricolage text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#141416] leading-[1.15]">
@@ -329,7 +348,7 @@ export const About: React.FC = () => {
       </section>
 
       {/* Team Section */}
-      <section className="py-10 sm:py-16 lg:py-28 max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
+      <section className="py-10 sm:py-16 lg:py-28 max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12">
         {/* Badge & Heading */}
         <div className="mb-6 sm:mb-12 lg:mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-testimonial-badge-bg border border-testimonial-badge-border text-testimonial-badge-text text-xs sm:text-sm font-medium mb-3 sm:mb-4">
@@ -364,7 +383,7 @@ export const About: React.FC = () => {
 
       {/* How We Make Impact Section */}
       <section className="w-full bg-[#FAFAFA] border-t border-neutral-100 py-12 sm:py-20 lg:py-24">
-        <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-12 w-full">
+        <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
             <div className="inline-flex items-center px-5 py-1.5 rounded-full border border-neutral-200 bg-white shadow-2xs text-primary text-xs sm:text-sm font-bold tracking-wider uppercase mb-4">
               HOW WE MAKE IMPACT
@@ -374,23 +393,18 @@ export const About: React.FC = () => {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {howWeMakeImpact.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-[24px] sm:rounded-[28px] p-6 sm:p-8 border border-neutral-200/80 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+                className="bg-white rounded-[20px] sm:rounded-[24px] p-5 sm:p-6 border border-neutral-200/80 shadow-xs hover:shadow-md transition-all duration-300 flex items-center gap-4"
               >
-                <div className="w-12 h-12 rounded-2xl bg-neutral-100 flex items-center justify-center mb-5">
+                <div className="w-12 h-12 rounded-2xl bg-neutral-100 flex items-center justify-center shrink-0">
                   {item.icon}
                 </div>
-                <div>
-                  <h3 className="font-bricolage text-lg sm:text-xl font-semibold text-[#141416] tracking-tight mb-2">
-                    {item.title}
-                  </h3>
-                  <p className="font-sans text-xs sm:text-sm text-neutral-700 leading-relaxed">
-                    {item.description}
-                  </p>
-                </div>
+                <h3 className="font-bricolage text-base sm:text-lg font-semibold text-[#141416] tracking-tight leading-snug">
+                  {item.title}
+                </h3>
               </div>
             ))}
           </div>

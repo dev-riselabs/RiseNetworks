@@ -66,18 +66,18 @@ export const NavBar: React.FC = () => {
 
   return (
     <header className="absolute top-5 left-0 right-0 z-50 w-full bg-transparent">
-      <div className="max-w-[95vw] lg:max-w-[80vw] mx-auto flex h-20 items-center justify-between px-6 sm:px-8 lg:px-12">
+      <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto flex h-20 items-center justify-between gap-4 px-6 sm:px-8 lg:px-10 xl:px-12">
         {/* Logo */}
-        <Link to="/" className="flex items-center">
+        <Link to="/" className="flex items-center shrink-0">
           <img
             src="/logo/rise_networks_logo.png"
             alt="Rise Networks"
-            className="h-10 sm:h-12 w-auto object-contain"
+            className="h-9 sm:h-11 xl:h-12 w-auto object-contain"
           />
         </Link>
 
         {/* Desktop Navigation Links - lg and above */}
-        <nav className="hidden lg:flex items-center gap-8 text-sm font-medium text-dark">
+        <nav className="hidden lg:flex items-center gap-5 xl:gap-8 text-sm font-medium text-dark">
           {navLinks.map((link) => {
             const isParentActive =
               (link.href !== '#' && location.pathname === link.href) ||
@@ -85,10 +85,10 @@ export const NavBar: React.FC = () => {
 
             if (link.subLinks) {
               return (
-                <div key={link.label} className="relative group py-2">
+                <div key={link.label} className="relative group py-2 shrink-0">
                   <button
                     type="button"
-                    className={`flex items-center gap-1 cursor-pointer transition-colors ${
+                    className={`flex items-center gap-1 whitespace-nowrap cursor-pointer transition-colors ${
                       isParentActive ? 'text-primary font-semibold' : 'text-dark hover:text-primary'
                     }`}
                   >
@@ -152,7 +152,7 @@ export const NavBar: React.FC = () => {
               <Link
                 key={link.label}
                 to={link.href}
-                className={`relative group flex items-center gap-1 cursor-pointer transition-colors ${
+                className={`relative group flex items-center gap-1 whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
                   isParentActive ? 'text-primary font-semibold' : 'text-dark hover:text-primary'
                 }`}
               >
@@ -175,9 +175,9 @@ export const NavBar: React.FC = () => {
         </nav>
 
         {/* Action / CTA Button - lg and above */}
-        <div className="hidden lg:flex items-center">
+        <div className="hidden lg:flex items-center shrink-0">
           <Link to="/partners">
-            <Button variant="primary" size="lg" rounded="full">
+            <Button variant="primary" size="lg" rounded="full" className="whitespace-nowrap">
               Get Started
             </Button>
           </Link>
