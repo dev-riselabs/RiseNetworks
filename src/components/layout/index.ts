@@ -1,4 +1,5 @@
 export * from './Footer'
+export * from './V2Footer'
 export * from './Layout'
 export * from './NavBar'
 export * from './ScrollToTop'

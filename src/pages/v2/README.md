@@ -1,0 +1,148 @@
+# V2 Pages Guide (`/v2`)
+
+This folder contains the rebuilt **V2** pages served under the `/v2` route prefix so the new design can be built and reviewed in parallel without affecting the existing `/` site.
+
+---
+
+## 1. Routing & Layout Architecture
+
+Existing pages and V2 pages **share the same header (`NavBar`)** and use **different footers**.
+
+### `src/components/layout/Layout.tsx`
+Updated to support React Router nested routes via `<Outlet />` and an optional `footer` prop:
+- `children?: React.ReactNode` — keeps backward compatibility if used as a wrapper.
+- `footer?: React.ReactNode` — overrides the default `<Footer />` when passed.
+- Always renders `<NavBar />`, `<main>{children ?? <Outlet />}</main>`, and `{footer ?? <Footer />}`.
+
+### `src/components/layout/V2Footer.tsx`
+Dedicated footer rendered on all `/v2/*` routes, exported from `src/components/layout/index.ts`. Includes the Rise Networks footer logo & tagline, 4 structured link columns (`MEET RISE`, `WHAT WE DO` / `GET IN TOUCH` / `NEWSROOM`, `TECH ACADEMY`, `KNOWLEDGE HUB`), the right-hand orange-bordered contact & **NGOsource** Equivalency Determination card (`/logo/ngo_source_logo.png`), and the bottom copyright/terms/social bar.
+
+### `src/App.tsx`
+Routes are split into two layout route groups:
+- **Existing routes:** Wrapped in `<Route element={<Layout />}>` (renders `NavBar` + original `Footer`).
+- **V2 routes:** Wrapped in `<Route path="/v2" element={<Layout footer={<V2Footer />} />}>` (renders `NavBar` + `V2Footer`).
+  - `/v2` (`index`) renders lazy-loaded `src/pages/v2/Home.tsx`.
+
+---
+
+## 2. Reusable Theme Tokens & Styles (`src/index.css`)
+
+- **Font — Space Grotesk:** Imported from Google Fonts and registered in `@theme` as `--font-space`, exposing the Tailwind utility class **`font-space`**.
+  - Existing fonts (`font-sans` for Inter, `font-bricolage` for Bricolage Grotesque) remain unchanged.
+- **V2 Color Tokens (`@theme`):**
+  - `--color-v2-slate`: `#DEE3EB` (`bg-v2-slate` / `text-v2-slate`)
+  - `--color-v2-mint`: `#E3F3EC` (`bg-v2-mint`)
+  - `--color-v2-peach`: `#FAE9E2` (`bg-v2-peach`)
+  - `--color-v2-cream`: `#FFF8F2` (`bg-v2-cream`)
+  - `--color-v2-badge-text`: `#7C2D12` (`text-v2-badge-text`)
+  - `--color-v2-purple`: `#782B7E` (`bg-v2-purple`)
+  - `--color-v2-orange`: `#FF6B00` (`bg-v2-orange`)
+  - Reused existing tokens: `--color-primary` (`#EE7747`), `--color-partner-blue` (`#29ABE2`), and testimonial tokens (`--color-testimonial-badge-bg`, `--color-testimonial-badge-border`, `--color-testimonial-badge-text`, plus added `--color-testimonial-card: #1EA359`).
+- **Reusable Background Utility — `.bg-v2-hero`:**
+  - Combines a subtle `64px × 64px` square grid overlay with multi-point pastel radial/linear gradients blending `#FAE9E2`, `#DEE3EB`, and `#E3F3EC`.
+
+---
+
+## 3. V2 Home Page (`src/pages/v2/Home.tsx`)
+
+### Section A: Hero (`.bg-v2-hero`)
+Uses a `12`-column responsive grid (`lg:grid-cols-12 items-stretch`) split **`7 / 5`** on desktop so the right photo container stretches vertically to match the full left column (from the top of the badge down to the bottom of the metrics row).
+
+- **Left Column (`lg:col-span-7`):**
+  - **Badge (`Skills · Ethics · Impact · Inclusion`):** `font-sans` (Inter), `#7C2D12` text, `#FFFFFF` background, `1px` semi-transparent `#EE7747` border (`border-[#EE7747]/40`).
+  - **Headline:** `font-space` (Space Grotesk), locked into 4 lines with *Human Centred Innovation* highlighted in `text-primary` (`#EE7747`).
+  - **Description Paragraph:** `font-sans` (Inter).
+  - **CTAs:** *Explore programmes →* (primary pill → `/programs`) and *Watch Our Story* (outlined pill → `/videos`).
+  - **Metrics Row (`heroMetrics`):** Numbers (`1,000 +`, `20 +`, `30 +`) in `font-space`; labels in `font-sans`.
+- **Right Column (`lg:col-span-5`):**
+  - Main photo: `/images/gov_1.jpg` inside an elongated rounded container (`h-full` on desktop, `object-cover object-[20%_center]`).
+  - Decorative accents: purple L-frame (`#782B7E`) behind top/right, orange circle (`#FF6B00`) at top-left, blue rounded plus SVG (`#29ABE2`) at bottom-right.
+  - Floating bottom-left white label card: *Africa Next AI Fellowship / (Next cohort date)*.
+- **Bottom 3-Card Highlights Grid (`heroHighlights`):**
+  - *AI Education*, *Ethical Tech Policy*, and *Community Innovation*.
+  - Titles use `font-space`; descriptions use `font-sans`.
+
+### Section B: Who We Are (`bg-[#FFF8F2]`)
+- **Eyebrow:** Horizontal `#EE7747` bar + uppercase `RISE NETWORKS` (`font-sans`).
+- **Heading:** **Only** `Who we are` uses **`font-space`** (Space Grotesk); the eyebrow, paragraph, and CTA button all use **`font-sans`** (Inter).
+- **Staggered 2-Column Media Layout (`md:grid-cols-12`):**
+  - Left (`md:col-span-7`): *Know more about us →* button (links to `/about-us`) above `/images/home_hero_img_1.png`.
+  - Right (`md:col-span-5`): `/images/home_hero_img_2.png` aligned with the top of the button.
+- **Decorative SVG:** Exact concentric-circle orange stroke SVG (`viewBox="0 0 472 221"`, `#EE7747`) anchored at the bottom-right corner behind the content (`z-0`).
+
+### Section C: Our Vision & Our Mission (`bg-white`)
+- **2-Column Full-Bleed Image Cards (`md:grid-cols-2`):**
+  - First card (`OUR VISION`): `/images/why_rise_networks.png` with dark moody overlay (`bg-black/62`).
+  - Second card (`OUR MISSION`): `/images/gov_1.jpg` with dark moody overlay (`bg-black/72`).
+- **Floating Glassmorphic Panel:** Uses `bg-white/[0.08] backdrop-blur-md border border-primary/55` anchored near the bottom of each card (`flex items-end`).
+- **Typography:** **Only** `OUR VISION` and `OUR MISSION` titles use **`font-space`** (Space Grotesk); the body paragraphs use **`font-sans`** (Inter).
+
+### Section D: Impact Stats Banner (`bg-primary`)
+- Rounded `bg-primary` (`#EE7747`) 4-column banner displaying `25k+`, `25+`, `10+`, and `Trusted By`.
+- **Typography:** Titles use **`font-space`** (Space Grotesk); descriptions use **`font-sans`** (Inter).
+
+### Section E: Our Approach (`bg-white`)
+- **Heading & Intro:** `Our Approach` in **`font-space`**; description paragraph in **`font-sans`**.
+- **3-Column Cards (`md:grid-cols-3`):**
+  - `01` **People** (`bg-footer-bg` / `#141416`)
+  - `02` **Technology** (`bg-primary` / `#EE7747`)
+  - `03` **Society & Institutions** (`bg-footer-bg` / `#141416`)
+- **Typography:** Numbers (`01`, `02`, `03`) and card titles use **`font-space`**; descriptions use **`font-sans`**.
+- **Accent SVG:** Semi-transparent white ring SVG (`viewBox="0 0 163 114"`, `strokeOpacity="0.6"`) anchored at the bottom-right corner of each card.
+
+### Section F: Six Programme Pillars (`bg-v2-cream`)
+- **Typography:** Main heading (*We deliver our work through 6 interconnected programme pillars.*) and the 3 pillar titles use **`font-space`** (Space Grotesk); the eyebrow (`SIX PROGRAMME PILLARS`), `PILLAR 01`–`03` labels, descriptions, and *View all programme pillars →* button use **`font-sans`** (Inter).
+- **3-Column Bordered Grid:** `border-primary/55` outer/divider borders with a thick `border-t-primary` top bar displaying Pillars 01–03.
+- **Decorative SVGs:** Top-right (`588×190`), bottom-left (`470×150`), and bottom-right (`318×168`) orange concentric-circle SVGs (`#EE7747`) behind the content (`z-0`).
+
+### Section G: Flagship Programmes Slider (`src/components/v2/FlagshipProgrammesSlider.tsx`)
+- Full-bleed interactive showcase banner with dark gradient overlay and background photos from `public/images/`.
+- **Controls:** Previous/Next arrows, live progress bar (`(activeIndex + 1) / 7`), Play/Pause autoplay toggle (`6s` interval), and 7 clickable selector cards (`01`–`07`).
+- **Typography:** Section heading, slide number, and slide title use **`font-space`**; descriptions, controls, and card labels use **`font-sans`**.
+
+### Section H: How We Create Impact (reuses `src/components/ui/InteractiveFeatureList.tsx`)
+- Extended `InteractiveFeatureList` with optional `headingFontClass` (default `'font-bricolage'`) and `showImageOverlay` (default `true`) so existing V1 pages remain untouched.
+- V2 passes `headingFontClass="font-space"` and `showImageOverlay={false}` with `/images/hero_where_we_create_impact.png` across the 6 impact rows.
+
+### Section I: Our Partnerships (`bg-white`)
+- **Typography:** Heading (`Our Partnerships`) uses **`font-space`**; description paragraph and *Partner with Rise Networks →* button use **`font-sans`**.
+- **4×4 Bordered Logo Grid:** Reuses `/logo/ford_foundation_logo.png`, `/logo/microsoft_logo.png`, `/logo/canon_logo.png`, and `/logo/kpmg_logo.png` in a crisp single-border cell grid (`border-neutral-100`).
+
+### Section J: Our Commitment Banner (`bg-primary`)
+- **Typography:** Main heading (*Technology must serve humanity. Africa must help shape what comes next*) uses **`font-space`**; eyebrow (`OUR COMMITMENT`) and body paragraph use **`font-sans`**.
+- **Decorative SVGs:** Top-right (`588×225`) and bottom/diagonal-right (`318×242`) semi-transparent white concentric-circle SVGs (`strokeOpacity="0.75"`).
+
+### Section K: Testimonials (reuses V1 card via `src/components/ui/TestimonialsSection.tsx`)
+- Mirrors the V1 testimonial card markup, `/images/home_testimonial_bg.png` background, quote SVGs, Prev/Next circular buttons, and default 3 testimonials in a reusable `TestimonialsSection` component (with optional `avatar` field on `TestimonialItem`), leaving `src/pages/Home.tsx` untouched.
+- V2 passes `headingFontClass="font-space"` so **Real users. / Real results.** renders in **Space Grotesk** while the badge, subheading, quote, author name, and role render in **`font-sans`** (Inter).
+- Uses theme tokens `bg-testimonial-card`, `text-testimonial-card`, and `bg-testimonial-badge-bg` / `border-testimonial-badge-border` / `text-testimonial-badge-text`.
+
+### Section L: Footer CTA (`src/components/ui/CtaCard.tsx`)
+- Reuses `CtaCard` with `overlapFooter={true}` overlapping cleanly into `V2Footer`.
+- Extended `CtaCard` with optional `headingFontClass` (default `'font-bricolage'`); V2 passes `headingFontClass="font-space"` so **Ready to Shape Africa’s Tech Future?** uses **Space Grotesk**.
+
+---
+
+## 4. Adding More V2 Pages
+
+1. Create the new component under `src/pages/v2/<PageName>.tsx`.
+2. Lazy-load it in `src/App.tsx`:
+   ```tsx
+   const V2About = lazy(() => import('./pages/v2/About'))
+   ```
+3. Register it as a child route inside the `/v2` group (relative path, no leading slash):
+   ```tsx
+   <Route path="/v2" element={<Layout footer={<V2Footer />} />}>
+     <Route index element={<V2Home />} />
+     <Route path="about-us" element={<V2About />} />
+   </Route>
+   ```
+   This automatically serves it at `/v2/about-us` with the shared `NavBar` and `V2Footer`.
+
+---
+
+## 5. Promoting V2 to Live (`/`) Later
+
+When the rebuild is ready to replace the existing pages:
+1. Move the `<Route>` entries out of the `/v2` parent into the main `<Layout footer={<V2Footer />}>` group (or replace the default `Footer` with `V2Footer`).
+2. Change `<Route index element={<V2Home />} />` to `<Route path="/" element={<V2Home />} />`.

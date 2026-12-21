@@ -14,6 +14,8 @@ export interface InteractiveFeatureListProps {
   items: InteractiveItem[]
   defaultIndex?: number
   className?: string
+  headingFontClass?: string
+  showImageOverlay?: boolean
 }
 
 export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
@@ -22,6 +24,8 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
   items,
   defaultIndex = 0,
   className = '',
+  headingFontClass = 'font-bricolage',
+  showImageOverlay = true,
 }) => {
   const [activeIndex, setActiveIndex] = useState(defaultIndex)
 
@@ -49,11 +53,11 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
 
         {/* Section Header */}
         <div className="relative z-10 mb-6 sm:mb-12 lg:mb-16">
-          <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-2 sm:mb-4">
+          <h2 className={`${headingFontClass} text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-2 sm:mb-4`}>
             {title}
           </h2>
           {subtitle && (
-            <p className="text-sm sm:text-lg text-muted font-normal leading-relaxed max-w-2xl">
+            <p className="font-sans text-sm sm:text-lg text-muted font-normal leading-relaxed max-w-2xl">
               {subtitle}
             </p>
           )}
@@ -79,7 +83,7 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                     <div className="relative py-5 sm:py-9 px-4 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between min-h-0 sm:min-h-[180px] overflow-visible">
                       {/* Text content on the left — constrained so floating image never overlaps text */}
                       <div className="w-full md:max-w-[calc(100%-260px)] lg:max-w-[calc(100%-340px)] xl:max-w-[calc(100%-430px)] pr-0 md:pr-6">
-                        <h3 className="font-bricolage text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2 sm:mb-3">
+                        <h3 className={`${headingFontClass} text-xl sm:text-3xl font-medium text-dark tracking-tight leading-snug mb-2 sm:mb-3`}>
                           {item.title}
                         </h3>
 
@@ -118,7 +122,9 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                             alt={item.title}
                             className="w-full h-full object-cover transition-all duration-300"
                           />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                          {showImageOverlay && (
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                          )}
                         </div>
                       </div>
 
@@ -130,14 +136,16 @@ export const InteractiveFeatureList: React.FC<InteractiveFeatureListProps> = ({
                             alt={item.title}
                             className="w-full h-auto object-cover"
                           />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                          {showImageOverlay && (
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent pointer-events-none" />
+                          )}
                         </div>
                       </div>
                     </div>
                   ) : (
                     /* Inactive Collapsed Row — also constrained so protruding image from active neighbor never covers title */
                     <div className="py-4 sm:py-8 px-4 sm:px-10 flex items-center justify-between">
-                      <h3 className="w-full md:max-w-[calc(100%-260px)] lg:max-w-[calc(100%-340px)] xl:max-w-[calc(100%-430px)] font-bricolage text-lg sm:text-2xl lg:text-[28px] xl:text-[32px] font-medium text-dark tracking-tight">
+                      <h3 className={`w-full md:max-w-[calc(100%-260px)] lg:max-w-[calc(100%-340px)] xl:max-w-[calc(100%-430px)] ${headingFontClass} text-lg sm:text-2xl lg:text-[28px] xl:text-[32px] font-medium text-dark tracking-tight`}>
                         {item.title}
                       </h3>
                     </div>

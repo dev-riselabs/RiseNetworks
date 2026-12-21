@@ -4,9 +4,14 @@ import { Button } from './Button'
 export interface CtaCardProps {
   className?: string
   overlapFooter?: boolean
+  headingFontClass?: string
 }
 
-export const CtaCard: React.FC<CtaCardProps> = ({ className = '', overlapFooter = true }) => {
+export const CtaCard: React.FC<CtaCardProps> = ({
+  className = '',
+  overlapFooter = true,
+  headingFontClass = 'font-bricolage',
+}) => {
   const [email, setEmail] = useState('')
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -28,7 +33,7 @@ export const CtaCard: React.FC<CtaCardProps> = ({ className = '', overlapFooter 
       >
         {/* Inner Floating White Card */}
         <div className="bg-white rounded-[24px] sm:rounded-[36px] shadow-2xl p-8 sm:p-12 lg:p-16 max-w-4xl w-full text-center border border-white/80">
-          <h2 className="font-bricolage text-3xl sm:text-4xl lg:text-[44px] font-medium text-dark tracking-tight leading-tight mb-4">
+          <h2 className={`${headingFontClass} text-3xl sm:text-4xl lg:text-[44px] font-medium text-dark tracking-tight leading-tight mb-4`}>
             Ready to Shape Africa's <br className="hidden sm:inline" />
             Tech Future?
           </h2>

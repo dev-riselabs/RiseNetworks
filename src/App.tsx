@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Layout from './components/layout/Layout'
+import V2Footer from './components/layout/V2Footer'
 import ScrollToTop from './components/layout/ScrollToTop'
 
 const Home = lazy(() => import('./pages/Home'))
@@ -29,14 +30,16 @@ const PhotoDetail = lazy(() => import('./pages/PhotoDetail'))
 const MediaReleases = lazy(() => import('./pages/MediaReleases'))
 const MediaReleaseDetail = lazy(() => import('./pages/MediaReleaseDetail'))
 const Videos = lazy(() => import('./pages/Videos'))
+const V2Home = lazy(() => import('./pages/v2/Home'))
 
 const App = () => {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <Layout>
-        <Suspense fallback={<div className="flex h-screen items-center justify-center">Loading...</div>}>
-          <Routes>
+      <Suspense fallback={<div className="flex h-screen items-center justify-center">Loading...</div>}>
+        <Routes>
+          {/* Existing Site Routes (shared NavBar + Footer) */}
+          <Route element={<Layout />}>
             <Route path="/" element={<Home />} />
             <Route path="/about-us" element={<About />} />
             <Route path="/why-rise-networks" element={<WhyRise />} />
@@ -63,9 +66,14 @@ const App = () => {
             <Route path="/media-releases" element={<MediaReleases />} />
             <Route path="/media-releases/:id" element={<MediaReleaseDetail />} />
             <Route path="/videos" element={<Videos />} />
-          </Routes>
-        </Suspense>
-      </Layout>
+          </Route>
+
+          {/* Rebuilt Pages under /v2 (same NavBar + separate V2Footer) */}
+          <Route path="/v2" element={<Layout footer={<V2Footer />} />}>
+            <Route index element={<V2Home />} />
+          </Route>
+        </Routes>
+      </Suspense>
     </BrowserRouter>
   )
 }
