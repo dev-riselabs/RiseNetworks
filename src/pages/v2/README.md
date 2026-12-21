@@ -22,6 +22,8 @@ Routes are split into two layout route groups:
 - **Existing routes:** Wrapped in `<Route element={<Layout />}>` (renders `NavBar` + original `Footer`).
 - **V2 routes:** Wrapped in `<Route path="/v2" element={<Layout footer={<V2Footer />} />}>` (renders `NavBar` + `V2Footer`).
   - `/v2` (`index`) renders lazy-loaded `src/pages/v2/Home.tsx`.
+  - `/v2/programs` renders lazy-loaded `src/pages/v2/Programs.tsx`.
+  - `/v2/ai-for-industries` renders lazy-loaded `src/pages/v2/AiForIndustries.tsx`.
 
 ---
 
@@ -123,7 +125,56 @@ Uses a `12`-column responsive grid (`lg:grid-cols-12 items-stretch`) split **`7 
 
 ---
 
-## 4. Adding More V2 Pages
+## 4. V2 Programmes Page (`src/pages/v2/Programs.tsx`) & Reusable Hero (`src/components/v2/V2PageHero.tsx`)
+
+### `V2PageHero` Layout Component
+Reusable orange hero banner layout for V2 inner pages:
+- Renders a `bg-v2-cream` top header strip behind the shared absolute `NavBar`.
+- Renders the full-bleed `bg-primary` banner with the top-left (`190×124`) and bottom-right (`155×150`) semi-transparent white concentric arc SVGs (`strokeOpacity="0.7"`).
+- Accepts `title`, `description`, `image`, `imageAlt`, `titleFontClass` (defaults to `'font-bricolage'`), or custom `children`.
+
+### Section A: Programmes Hero (`/v2/programs`)
+- Uses `V2PageHero` with `titleFontClass="font-bricolage"` on **Programmes built for a changing continent.**, Inter (`font-sans`) on the subtitle paragraph, and `/images/v2/programmes_hero_img.png` on the right.
+
+### Section B: Explore Flagship Programmes (`bg-v2-cream`)
+- Eyebrow (`FLAGSHIP PROGRAMMES`) and descriptions/links use **`font-sans`** (Inter); section heading (**Explore our flagship programmes**) and all 7 card titles use **`font-space`** (Space Grotesk).
+- 2-column grid displaying 6 square-image cards (`aspect-square`: `/images/gov_1.jpg`, `ai4elections.png`, `civix_ai.png`, `ai_childhood_project_img.png`, `/images/gov_1.jpg`, `make-mation_youth_festival_img.png`) and the 7th full-width spanning card (`md:col-span-2`, `aspect-[2480/1224]`, `her_safety_first_img.png`).
+- Cards using PNGs with pre-rounded top corners skip outer top-radius clipping and keep `bg-white` on the text body below so corners render cleanly with no bleed.
+
+### Section C: Six Programme Pillars (`bg-v2-cream`)
+- Displays all **6 pillars** across two 3-column bordered rows (`PILLAR 01`–`03` and `PILLAR 04`–`06`), each with a thick `border-t-primary` top bar and `border-primary/55` dividers.
+- Heading and pillar titles use **`font-space`** (Space Grotesk); eyebrow, labels, descriptions, and CTA use **`font-sans`** (Inter).
+- Decorative orange concentric-circle SVGs (`#EE7747`) anchored at top-right (`588×190`), bottom-left (`355×139`), and bottom-right (`376×139`).
+
+### Section D: Footer CTA (`src/components/ui/CtaCard.tsx`)
+- Reuses `CtaCard` with `overlapFooter={true}` and `headingFontClass="font-space"` overlapping cleanly into `V2Footer`.
+
+---
+
+## 5. V2 AI in Industries Page (`src/pages/v2/AiForIndustries.tsx`)
+
+### Section A: Hero (`/v2/ai-for-industries`)
+- Reuses `V2PageHero` with `titleFontClass="font-bricolage"` on **AI in Industries for Africa / Townhall series**, Inter (`font-sans`) on the subtitle paragraph, and `/images/v2/ai_in_africa.png` sized generously for the wide Africa collage graphic.
+
+### Section B: Flagship Programmes Overview (`bg-v2-cream`)
+- Eyebrow (`FLAGSHIP PROGRAMMES`) and body paragraph use **`font-sans`** (Inter); heading (**A practical platform for meaningful change**) uses **`font-space`** (Space Grotesk).
+- Displays `/images/v2/flagship_programmes.png` (`2480×1182`) with `w-full h-auto` to preserve its built-in rounded corners cleanly.
+
+### Section C: Objective (reuses `src/components/ui/InteractiveAccordion.tsx`)
+- Extended `InteractiveAccordion` with backward-compatible optional props (`headerAlign`, `headingFontClass`, `variant`, `showProgressRing`) so V1 remains untouched.
+- V2 uses the default expanding V1 accordion behavior (`autoPlayInterval={5000}`, animated progress ring, collapsed inactive title tabs) with `headerAlign="left"`, `headingFontClass="font-space"`, `activeBgColor="bg-program-pillar-active"`, and `/images/partner_who_can_partner_img.png`.
+
+### Section D: Focus Areas (`bg-v2-cream`)
+- 2-column grid of all 8 AI focus areas (`AI in Education`, `AI in Healthcare`, `AI in Agriculture`, `AI in Governance`, `AI in Media & Communications`, `AI in Energy and Environment`, `AI in Finance`, `AI in Manufacturing`), using their pre-framed PNGs under `/images/v2/` (note filename `ai_in_goverance.png`).
+- Titles use **`font-space`**; descriptions and `Coming Soon ↗` pills use **`font-sans`** (Inter).
+- Decorative assets saved cleanly under `public/images/v2/`: `focus_wave_top_left.svg`, `focus_wave_bottom_left.svg` (mirrored for bottom-right because the supplied bottom-right SVG was truncated), plus lightweight `DotGridSvg` (`5×16` `#E97546` dot grids).
+
+### Section E: Footer CTA (`src/components/ui/CtaCard.tsx`)
+- Reuses `CtaCard` with `overlapFooter={true}` and `headingFontClass="font-space"` overlapping cleanly into `V2Footer`.
+
+---
+
+## 6. Adding More V2 Pages
 
 1. Create the new component under `src/pages/v2/<PageName>.tsx`.
 2. Lazy-load it in `src/App.tsx`:
@@ -134,6 +185,7 @@ Uses a `12`-column responsive grid (`lg:grid-cols-12 items-stretch`) split **`7 
    ```tsx
    <Route path="/v2" element={<Layout footer={<V2Footer />} />}>
      <Route index element={<V2Home />} />
+     <Route path="programs" element={<V2Programs />} />
      <Route path="about-us" element={<V2About />} />
    </Route>
    ```
@@ -141,7 +193,7 @@ Uses a `12`-column responsive grid (`lg:grid-cols-12 items-stretch`) split **`7 
 
 ---
 
-## 5. Promoting V2 to Live (`/`) Later
+## 7. Promoting V2 to Live (`/`) Later
 
 When the rebuild is ready to replace the existing pages:
 1. Move the `<Route>` entries out of the `/v2` parent into the main `<Layout footer={<V2Footer />}>` group (or replace the default `Footer` with `V2Footer`).

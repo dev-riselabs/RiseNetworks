@@ -31,6 +31,8 @@ const MediaReleases = lazy(() => import('./pages/MediaReleases'))
 const MediaReleaseDetail = lazy(() => import('./pages/MediaReleaseDetail'))
 const Videos = lazy(() => import('./pages/Videos'))
 const V2Home = lazy(() => import('./pages/v2/Home'))
+const V2Programs = lazy(() => import('./pages/v2/Programs'))
+const V2AiForIndustries = lazy(() => import('./pages/v2/AiForIndustries'))
 
 const App = () => {
   return (
@@ -71,6 +73,8 @@ const App = () => {
           {/* Rebuilt Pages under /v2 (same NavBar + separate V2Footer) */}
           <Route path="/v2" element={<Layout footer={<V2Footer />} />}>
             <Route index element={<V2Home />} />
+            <Route path="programs" element={<V2Programs />} />
+            <Route path="ai-for-industries" element={<V2AiForIndustries />} />
           </Route>
         </Routes>
       </Suspense>

@@ -18,6 +18,10 @@ export interface InteractiveAccordionProps {
   defaultIndex?: number
   className?: string
   imageClassName?: string
+  headerAlign?: 'center' | 'left'
+  headingFontClass?: string
+  variant?: 'default' | 'compact'
+  showProgressRing?: boolean
   children?: React.ReactNode
 }
 
@@ -34,6 +38,10 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
   defaultIndex = 0,
   className = '',
   imageClassName = '',
+  headerAlign = 'center',
+  headingFontClass = 'font-bricolage',
+  variant = 'default',
+  showProgressRing = true,
   children,
 }) => {
   const [activeIndex, setActiveIndex] = useState(defaultIndex)
@@ -61,7 +69,13 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
     <section className={`w-full bg-white py-10 sm:py-16 lg:py-24 ${className}`}>
       <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">
         {/* Section Header */}
-        <div className="text-center max-w-4xl mx-auto mb-8 sm:mb-14 lg:mb-20">
+        <div
+          className={
+            headerAlign === 'left'
+              ? 'text-left max-w-4xl mb-8 sm:mb-10'
+              : 'text-center max-w-4xl mx-auto mb-8 sm:mb-14 lg:mb-20'
+          }
+        >
           {badge && (
             typeof badge === 'string' ? (
               <div className="inline-flex items-center px-6 py-2 rounded-full border border-neutral-200 bg-white shadow-2xs text-[#EE7747] text-xs sm:text-sm font-bold tracking-wider uppercase mb-5">
@@ -71,25 +85,45 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
               badge
             )
           )}
-          <h2 className="font-bricolage text-2xl sm:text-5xl lg:text-[56px] font-medium text-dark tracking-tight leading-tight mb-2 sm:mb-4">
+          <h2
+            className={`${headingFontClass} ${
+              headerAlign === 'left'
+                ? 'text-3xl sm:text-4xl lg:text-[44px] font-bold'
+                : 'text-2xl sm:text-5xl lg:text-[56px] font-medium'
+            } text-dark tracking-tight leading-tight ${subtitle ? 'mb-2 sm:mb-4' : ''}`}
+          >
             {title}
           </h2>
           {subtitle && (
-            <p className="font-sans text-sm sm:text-lg text-muted font-normal leading-relaxed max-w-2xl mx-auto">
+            <p
+              className={`font-sans text-sm sm:text-lg text-muted font-normal leading-relaxed max-w-2xl ${
+                headerAlign === 'left' ? '' : 'mx-auto'
+              }`}
+            >
               {subtitle}
             </p>
           )}
         </div>
 
         {/* 2-Column Content: Image & Interactive Accordion */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-14 items-center">
+        <div
+          className={`grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 xl:gap-12 ${
+            variant === 'compact' ? 'items-stretch' : 'items-center'
+          }`}
+        >
           {/* Image Column */}
           <div
             className={`lg:col-span-6 w-full h-full ${
               isImageLeft ? 'order-1' : 'order-1 lg:order-2'
             }`}
           >
-            <div className={`w-full h-[260px] sm:h-[380px] lg:h-[460px] xl:h-[540px] rounded-[24px] sm:rounded-[36px] overflow-hidden shadow-sm ${imageClassName}`}>
+            <div
+              className={`w-full ${
+                variant === 'compact'
+                  ? 'h-[320px] sm:h-[420px] lg:h-full lg:min-h-[540px] rounded-[20px] sm:rounded-[28px]'
+                  : 'h-[260px] sm:h-[380px] lg:h-[460px] xl:h-[540px] rounded-[24px] sm:rounded-[36px]'
+              } overflow-hidden shadow-sm ${imageClassName}`}
+            >
               <img
                 src={image}
                 alt={imageAlt}
@@ -100,12 +134,35 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
 
           {/* Accordion Tabs Column */}
           <div
-            className={`lg:col-span-6 flex flex-col space-y-3 sm:space-y-4 ${
-              isImageLeft ? 'order-2' : 'order-2 lg:order-1'
-            }`}
+            className={`lg:col-span-6 flex flex-col justify-between ${
+              variant === 'compact' ? 'gap-3.5 sm:gap-4' : 'space-y-3 sm:space-y-4'
+            } ${isImageLeft ? 'order-2' : 'order-2 lg:order-1'}`}
           >
             {items.map((item, idx) => {
               const isActive = activeIndex === idx
+
+              if (variant === 'compact') {
+                return (
+                  <div
+                    key={item.title}
+                    onClick={() => handleSelect(idx)}
+                    onMouseEnter={() => handleSelect(idx)}
+                    className={`transition-all duration-300 rounded-2xl cursor-pointer select-none px-5 sm:px-7 py-5 sm:py-6 flex items-center ${
+                      isActive
+                        ? `${activeBgColor} text-white shadow-sm`
+                        : 'bg-white border border-neutral-100 hover:bg-tab-inactive-bg text-neutral-700 shadow-2xs'
+                    }`}
+                  >
+                    <p
+                      className={`font-sans text-sm sm:text-base lg:text-[17px] font-normal leading-relaxed ${
+                        isActive ? 'text-white' : 'text-neutral-700'
+                      }`}
+                    >
+                      {item.description}
+                    </p>
+                  </div>
+                )
+              }
 
               return (
                 <div
@@ -122,46 +179,52 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
                     /* Active State with Animated Progress Ring & Description */
                     <div>
                       <div className="flex items-center gap-3">
-                        <svg
-                          key={`timer-${activeIndex}-${timerKey}`}
-                          className="w-5 h-5 shrink-0 -rotate-90 text-white"
-                          viewBox="0 0 24 24"
-                        >
-                          <circle
-                            cx="12"
-                            cy="12"
-                            r="9"
-                            stroke="currentColor"
-                            strokeWidth="2.5"
-                            className="opacity-25"
-                            fill="none"
-                          />
-                          <circle
-                            cx="12"
-                            cy="12"
-                            r="9"
-                            stroke="currentColor"
-                            strokeWidth="2.5"
-                            strokeLinecap="round"
-                            strokeDasharray="56.55"
-                            fill="none"
-                            className="animate-progress-ring"
-                          />
-                        </svg>
+                        {showProgressRing && (
+                          <svg
+                            key={`timer-${activeIndex}-${timerKey}`}
+                            className="w-5 h-5 shrink-0 -rotate-90 text-white"
+                            viewBox="0 0 24 24"
+                          >
+                            <circle
+                              cx="12"
+                              cy="12"
+                              r="9"
+                              stroke="currentColor"
+                              strokeWidth="2.5"
+                              className="opacity-25"
+                              fill="none"
+                            />
+                            <circle
+                              cx="12"
+                              cy="12"
+                              r="9"
+                              stroke="currentColor"
+                              strokeWidth="2.5"
+                              strokeLinecap="round"
+                              strokeDasharray="56.55"
+                              fill="none"
+                              className="animate-progress-ring"
+                            />
+                          </svg>
+                        )}
 
-                        <h3 className="font-bricolage text-xl sm:text-2xl font-medium text-white tracking-tight">
+                        <h3 className={`${headingFontClass} text-xl sm:text-2xl font-medium text-white tracking-tight`}>
                           {item.title}
                         </h3>
                       </div>
 
-                      <p className="text-white/95 font-sans text-sm sm:text-base font-normal leading-relaxed mt-3 pl-8">
+                      <p
+                        className={`text-white/95 font-sans text-sm sm:text-base font-normal leading-relaxed mt-3 ${
+                          showProgressRing ? 'pl-8' : ''
+                        }`}
+                      >
                         {item.description}
                       </p>
                     </div>
                   ) : (
                     /* Inactive State */
                     <div>
-                      <h3 className="font-bricolage text-lg sm:text-xl font-medium text-dark tracking-tight">
+                      <h3 className={`${headingFontClass} text-lg sm:text-xl font-medium text-dark tracking-tight`}>
                         {item.title}
                       </h3>
                     </div>
