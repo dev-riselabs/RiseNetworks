@@ -11,6 +11,9 @@ export interface V2PageHeroProps {
   titleFontClass?: string
   topBandClassName?: string
   bannerClassName?: string
+  bannerPaddingClassName?: string
+  showBottomRightArc?: boolean
+  fullBleedRight?: React.ReactNode
   children?: React.ReactNode
 }
 
@@ -31,6 +34,9 @@ export const V2PageHero: React.FC<V2PageHeroProps> = ({
   titleFontClass = 'font-bricolage',
   topBandClassName = 'bg-v2-cream',
   bannerClassName = 'bg-primary',
+  bannerPaddingClassName = 'py-12 sm:py-16 lg:py-20',
+  showBottomRightArc = true,
+  fullBleedRight,
   children,
 }) => {
   return (
@@ -39,7 +45,7 @@ export const V2PageHero: React.FC<V2PageHeroProps> = ({
       <div className={`w-full h-[108px] sm:h-[116px] ${topBandClassName}`} aria-hidden="true" />
 
       {/* Orange Hero Banner */}
-      <section className={`relative w-full overflow-hidden ${bannerClassName} py-12 sm:py-16 lg:py-20`}>
+      <section className={`relative w-full overflow-hidden ${bannerClassName} ${bannerPaddingClassName}`}>
         {/* Top-Left Diagonal Concentric Arcs SVG */}
         <svg
           width="190"
@@ -55,17 +61,22 @@ export const V2PageHero: React.FC<V2PageHeroProps> = ({
         </svg>
 
         {/* Bottom-Right Diagonal Arc SVG */}
-        <svg
-          width="155"
-          height="150"
-          viewBox="0 0 155 150"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true"
-          className="pointer-events-none select-none absolute bottom-0 right-0 w-[100px] sm:w-[130px] lg:w-[155px] h-auto z-0"
-        >
-          <circle cx="131" cy="131" r="109.5" strokeWidth="43" stroke="white" strokeOpacity="0.7" />
-        </svg>
+        {showBottomRightArc && (
+          <svg
+            width="155"
+            height="150"
+            viewBox="0 0 155 150"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+            className="pointer-events-none select-none absolute bottom-0 right-0 w-[100px] sm:w-[130px] lg:w-[155px] h-auto z-0"
+          >
+            <circle cx="131" cy="131" r="109.5" strokeWidth="43" stroke="white" strokeOpacity="0.7" />
+          </svg>
+        )}
+
+        {/* Optional Full-Bleed Right Media (touches top/right/bottom banner edges) */}
+        {fullBleedRight}
 
         {/* Inner Content */}
         <div className="relative z-10 max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">

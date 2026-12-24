@@ -24,6 +24,8 @@ Routes are split into two layout route groups:
   - `/v2` (`index`) renders lazy-loaded `src/pages/v2/Home.tsx`.
   - `/v2/programs` renders lazy-loaded `src/pages/v2/Programs.tsx`.
   - `/v2/ai-for-industries` renders lazy-loaded `src/pages/v2/AiForIndustries.tsx`.
+  - `/v2/ai4elections` renders lazy-loaded `src/pages/v2/Ai4Elections.tsx`.
+  - `/v2/civix-ai` renders lazy-loaded `src/pages/v2/CivixAi.tsx`.
 
 ---
 
@@ -39,6 +41,9 @@ Routes are split into two layout route groups:
   - `--color-v2-badge-text`: `#7C2D12` (`text-v2-badge-text`)
   - `--color-v2-purple`: `#782B7E` (`bg-v2-purple`)
   - `--color-v2-orange`: `#FF6B00` (`bg-v2-orange`)
+  - `--color-v2-coral`: `#E97546` (`bg-v2-coral`)
+  - `--color-v2-amber`: `#F18338` (`text-v2-amber`)
+  - `--color-v2-sand`: `#F4EAD8` (`bg-v2-sand`)
   - Reused existing tokens: `--color-primary` (`#EE7747`), `--color-partner-blue` (`#29ABE2`), and testimonial tokens (`--color-testimonial-badge-bg`, `--color-testimonial-badge-border`, `--color-testimonial-badge-text`, plus added `--color-testimonial-card: #1EA359`).
 - **Reusable Background Utility — `.bg-v2-hero`:**
   - Combines a subtle `64px × 64px` square grid overlay with multi-point pastel radial/linear gradients blending `#FAE9E2`, `#DEE3EB`, and `#E3F3EC`.
@@ -131,7 +136,7 @@ Uses a `12`-column responsive grid (`lg:grid-cols-12 items-stretch`) split **`7 
 Reusable orange hero banner layout for V2 inner pages:
 - Renders a `bg-v2-cream` top header strip behind the shared absolute `NavBar`.
 - Renders the full-bleed `bg-primary` banner with the top-left (`190×124`) and bottom-right (`155×150`) semi-transparent white concentric arc SVGs (`strokeOpacity="0.7"`).
-- Accepts `title`, `description`, `image`, `imageAlt`, `titleFontClass` (defaults to `'font-bricolage'`), or custom `children`.
+- Accepts `title`, `description`, `image`, `imageAlt`, `titleFontClass` (defaults to `'font-bricolage'`), `bannerPaddingClassName`, `showBottomRightArc`, `fullBleedRight`, or custom `children`.
 
 ### Section A: Programmes Hero (`/v2/programs`)
 - Uses `V2PageHero` with `titleFontClass="font-bricolage"` on **Programmes built for a changing continent.**, Inter (`font-sans`) on the subtitle paragraph, and `/images/v2/programmes_hero_img.png` on the right.
@@ -174,7 +179,50 @@ Reusable orange hero banner layout for V2 inner pages:
 
 ---
 
-## 6. Adding More V2 Pages
+## 6. V2 #AI4Elections Hackathon Page (`src/pages/v2/Ai4Elections.tsx`)
+
+### Section A: Hero (`/v2/ai4elections`)
+- Reuses `V2PageHero` with `showBottomRightArc={false}`, `bannerPaddingClassName="py-0"`, and `fullBleedRight` so `/images/v2/ai4elections_hero_img.png` (`1120×942`, pre-cut left arc) sits flush against the top, right, and bottom edges of the orange banner.
+- Headline uses **`font-bricolage`**; description uses **`font-sans`** (Inter).
+
+### Section B: Flagship Programmes Overview (`bg-v2-cream`)
+- Eyebrow (`FLAGSHIP PROGRAMMES`), description, and *Visit official #AI4Elections Hackathon website →* CTA button use **`font-sans`** (Inter); heading (**A practical platform for meaningful change**) uses **`font-space`** (Space Grotesk).
+- Displays `/images/v2/flagship_programmes_image.png` (`2480×1182`) with `w-full h-auto block` to preserve its built-in rounded top-right corner.
+
+### Section C: Image Gallery Carousel (`src/components/v2/V2ImageGallerySlider.tsx`)
+- Reusable 2-column gallery slider with Prev/Next arrows, live progress track, and Play/Pause autoplay (`5s`), matching the control bar of `FlagshipProgrammesSlider`.
+- Currently cycles through 6 slides of `/images/v2/flagship_img_small.png` (`1224×1182`, preserving its built-in rounded top-right corner).
+
+### Section D: Objectives of the #AI4Elections Hackathon (reuses `src/components/ui/InteractiveAccordion.tsx`)
+- Renders 6 expanding accordion items with `headerAlign="left"`, `headingFontClass="font-space"`, `activeBgColor="bg-v2-coral"` (`#E97546`), `defaultIndex={3}`, `autoPlayInterval={5000}`, and `/images/our_program_img.png`.
+
+### Section E: Focus Areas (reuses `src/components/ui/InteractiveAccordion.tsx`)
+- Extended `InteractiveAccordion` with optional `bgClassName`, `titleColorClassName`, and `inactiveTabClassName` props so V1 stays unchanged.
+- Renders 5 expanding items on `bg-v2-sand` (`#F4EAD8`) with centered `text-v2-amber` (`#F18338`) **`font-space`** heading, `activeBgColor="bg-partner-blue"` (`#29ABE2`), `defaultIndex={1}`, and `/images/our_program_connected_ecosystem.png`.
+
+### Section F: Footer CTA (`src/components/ui/CtaCard.tsx`)
+- Reuses `CtaCard` with `overlapFooter={true}` and `headingFontClass="font-space"` overlapping cleanly into `V2Footer`.
+
+---
+
+## 7. V2 CIVIX AI Infrastructure Hub Page (`src/pages/v2/CivixAi.tsx`)
+
+### Section A: Hero (`/v2/civix-ai`)
+- Reuses `V2PageHero` with `showBottomRightArc={false}`, `bannerPaddingClassName="py-0"`, and `fullBleedRight` reusing `/images/v2/ai4elections_hero_img.png`.
+- Headline uses **`font-bricolage`**; description uses **`font-sans`** (Inter).
+
+### Section B: Flagship Programmes Overview (`bg-v2-cream`)
+- Mirrors `/v2/ai4elections` Section B with **`font-space`** heading (**A practical platform for meaningful change**), `/images/v2/flagship_programmes_image.png` (`w-full h-auto block` preserving the built-in rounded top-right corner), CIVIX description copy, and the *Visit official CIVIX AI Infrastructure Hub website →* CTA button.
+
+### Section C: Key Focus Areas and Objectives (reuses `src/components/ui/InteractiveAccordion.tsx`)
+- Renders 4 expanding accordion items (`Information Integrity & Anti-Misinformation`, `Capacity Building & Training`, `Needs Assessment & Local Impact`, `Accountable Technology`) with `headerAlign="left"`, `headingFontClass="font-space"`, `activeBgColor="bg-partner-blue"` (`#29ABE2`), `defaultIndex={1}`, `autoPlayInterval={5000}`, and `/images/our_program_connected_ecosystem.png`.
+
+### Section D: Footer CTA (`src/components/ui/CtaCard.tsx`)
+- Reuses `CtaCard` with `overlapFooter={true}` and `headingFontClass="font-space"` overlapping cleanly into `V2Footer`.
+
+---
+
+## 8. Adding More V2 Pages
 
 1. Create the new component under `src/pages/v2/<PageName>.tsx`.
 2. Lazy-load it in `src/App.tsx`:
@@ -193,7 +241,7 @@ Reusable orange hero banner layout for V2 inner pages:
 
 ---
 
-## 7. Promoting V2 to Live (`/`) Later
+## 9. Promoting V2 to Live (`/`) Later
 
 When the rebuild is ready to replace the existing pages:
 1. Move the `<Route>` entries out of the `/v2` parent into the main `<Layout footer={<V2Footer />}>` group (or replace the default `Footer` with `V2Footer`).

@@ -17,6 +17,9 @@ export interface InteractiveAccordionProps {
   autoPlayInterval?: number
   defaultIndex?: number
   className?: string
+  bgClassName?: string
+  titleColorClassName?: string
+  inactiveTabClassName?: string
   imageClassName?: string
   headerAlign?: 'center' | 'left'
   headingFontClass?: string
@@ -37,6 +40,9 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
   autoPlayInterval = 5000,
   defaultIndex = 0,
   className = '',
+  bgClassName = 'bg-white',
+  titleColorClassName = 'text-dark',
+  inactiveTabClassName = 'bg-tab-inactive-bg hover:bg-tab-inactive-hover text-dark',
   imageClassName = '',
   headerAlign = 'center',
   headingFontClass = 'font-bricolage',
@@ -66,7 +72,7 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
   const isImageLeft = imagePosition === 'left'
 
   return (
-    <section className={`w-full bg-white py-10 sm:py-16 lg:py-24 ${className}`}>
+    <section className={`w-full ${bgClassName} py-10 sm:py-16 lg:py-24 ${className}`}>
       <div className="max-w-[95vw] lg:max-w-[92vw] xl:max-w-[80vw] mx-auto px-6 sm:px-8 lg:px-10 xl:px-12 w-full">
         {/* Section Header */}
         <div
@@ -90,7 +96,7 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
               headerAlign === 'left'
                 ? 'text-3xl sm:text-4xl lg:text-[44px] font-bold'
                 : 'text-2xl sm:text-5xl lg:text-[56px] font-medium'
-            } text-dark tracking-tight leading-tight ${subtitle ? 'mb-2 sm:mb-4' : ''}`}
+            } ${titleColorClassName} tracking-tight leading-tight ${subtitle ? 'mb-2 sm:mb-4' : ''}`}
           >
             {title}
           </h2>
@@ -172,7 +178,7 @@ export const InteractiveAccordion: React.FC<InteractiveAccordionProps> = ({
                   className={`transition-all duration-300 rounded-2xl sm:rounded-[22px] cursor-pointer select-none ${
                     isActive
                       ? `${activeBgColor} text-white p-5 sm:p-7 shadow-sm`
-                      : 'bg-tab-inactive-bg hover:bg-tab-inactive-hover text-dark p-4 sm:p-6'
+                      : `${inactiveTabClassName} p-4 sm:p-6`
                   }`}
                 >
                   {isActive ? (

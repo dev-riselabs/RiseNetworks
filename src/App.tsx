@@ -33,6 +33,8 @@ const Videos = lazy(() => import('./pages/Videos'))
 const V2Home = lazy(() => import('./pages/v2/Home'))
 const V2Programs = lazy(() => import('./pages/v2/Programs'))
 const V2AiForIndustries = lazy(() => import('./pages/v2/AiForIndustries'))
+const V2Ai4Elections = lazy(() => import('./pages/v2/Ai4Elections'))
+const V2CivixAi = lazy(() => import('./pages/v2/CivixAi'))
 
 const App = () => {
   return (
@@ -75,6 +77,8 @@ const App = () => {
             <Route index element={<V2Home />} />
             <Route path="programs" element={<V2Programs />} />
             <Route path="ai-for-industries" element={<V2AiForIndustries />} />
+            <Route path="ai4elections" element={<V2Ai4Elections />} />
+            <Route path="civix-ai" element={<V2CivixAi />} />
           </Route>
         </Routes>
       </Suspense>
